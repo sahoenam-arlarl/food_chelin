@@ -1,0 +1,76 @@
+{
+ "region": "부산",
+ "date": "2026.12.25",
+ "keyword": "돼지국밥",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "추운 날엔",
+  "돼지국밥"
+ ],
+ "shops": [
+  {
+   "id": "2787112",
+   "name": "밀양순대돼지국밥",
+   "area": "해운대구 우동",
+   "point": "순대도 함께 담는\n24시간 국밥집",
+   "address": "부산 해운대구 구남로 28",
+   "hours": "24시간",
+   "lat": 35.1615031832,
+   "lon": 129.1603201603,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2759609",
+   "name": "쌍둥이돼지국밥 본점",
+   "area": "남구 대연동",
+   "point": "1996년부터 이어온\n수육백반",
+   "address": "부산 남구 유엔평화로 35-1",
+   "hours": "09:00~22:00",
+   "lat": 35.1317702478,
+   "lon": 129.0923062502,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2838432",
+   "name": "엄용백 돼지국밥",
+   "area": "수영구 광안동",
+   "point": "맑은 국물, 진한 국물\n골라 먹는 재미",
+   "address": "부산 수영구 수영로680번길 39",
+   "hours": "11:30~21:30 (마지막 주문 21:00)",
+   "lat": 35.1662323741,
+   "lon": 129.1172490421,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ],
+ "sources": [
+  "한국관광공사, DEN(덴)",
+  "지도: OpenStreetMap"
+ ]
+}
