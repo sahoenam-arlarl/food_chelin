@@ -1,0 +1,17 @@
+name: check-token
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["check_token.py", ".github/workflows/check-token.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check_token.py
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.FOOD_CHELIN_IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}

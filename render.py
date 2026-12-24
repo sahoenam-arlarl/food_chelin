@@ -1,0 +1,60 @@
+"""사용법: python3 render.py data.json 출력폴더  -> 1080x1350 JPEG 카드"""
+import html, io, json, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from PIL import Image
+
+HERE = Path(__file__).resolve().parent
+HANDLE = "@food_chelin"
+BRAND = f"<span class=brand><img src='{(HERE/'brand'/'logo.png').as_uri()}'>{HANDLE}</span>"
+THEME = {"부산": ("#0B4F6C", "#F4C95D"), "경기": ("#2F5D3A", "#F6B65A"), "서울": ("#7A1F2B", "#F3C27A")}
+e = lambda s: html.escape(str(s))
+br = lambda s: e(s).replace("\n", "<br>")
+
+BOWL = """<svg viewBox="0 0 600 420" class="bowl"><g fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".75">
+<path d="M210 120c-34-34 34-58 0-100M300 120c-34-34 34-58 0-100M390 120c-34-34 34-58 0-100"/></g>
+<ellipse cx="300" cy="195" rx="250" ry="48" fill="#fff"/><ellipse cx="300" cy="195" rx="218" ry="34" fill="var(--a)"/>
+<path d="M50 200c8 120 92 190 170 200h160c78-10 162-80 170-200-50 64-450 64-500 0z" fill="#fff"/></svg>"""
+
+def css(bg, ac):
+    faces = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url('{(HERE/'fonts'/f'Pretendard-{n}.otf').as_uri()}')}}"
+                    for n, w in (("Medium", 500), ("Bold", 700), ("Black", 900)))
+    return faces + f"""*{{box-sizing:border-box;margin:0}}:root{{--b:{bg};--a:{ac}}}
+body{{width:1080px;height:1350px;font-family:P;word-break:keep-all;overflow:hidden;font-weight:500;color:#1d1d1b}}
+main{{width:1080px;height:1350px;padding:84px;display:flex;flex-direction:column;position:relative}}
+.dark{{background:var(--b);color:#fff}}.light{{background:#FBF6EC}}
+.top{{display:flex;justify-content:space-between;align-items:center;font-size:34px;font-weight:700;margin-top:-24px}}
+.brand{{display:flex;align-items:center;gap:20px;font-size:38px}}.brand img{{height:124px}}
+h1{{font-size:128px;line-height:1.14;font-weight:900;letter-spacing:-4px;margin-top:28px}}
+h2{{font-size:92px;line-height:1.2;font-weight:900;letter-spacing:-3px}}
+.kw{{color:var(--a);font-size:44px;font-weight:700;margin-top:56px}}
+.bowl{{width:660px;position:absolute;right:84px;bottom:150px}}.foot{{margin-top:auto;font-size:34px}}
+.name{{font-size:52px;font-weight:700;color:var(--b);margin:60px 0 24px}}.desc{{font-size:44px;line-height:1.5;margin-top:44px}}
+dl{{margin-top:auto;border-top:4px solid var(--b);padding-top:36px;display:grid;grid-template-columns:130px 1fr;gap:22px;font-size:38px;line-height:1.4}}
+dt{{font-weight:700;color:var(--b)}}ol{{list-style:none;padding:0;margin-top:48px}}li{{font-size:48px;font-weight:700;padding:32px 0;border-bottom:2px solid #ffffff44}}
+li span{{display:block;font-size:34px;font-weight:500;opacity:.8;margin-top:8px}}.src{{margin-top:auto;font-size:30px;line-height:1.6;opacity:.85}}"""
+
+def pages(d):
+    tag = "샘플" if d.get("sample") else d["date"]
+    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><p class=kw>{e(d.get('label', '오늘의 검색어'))} ‘{e(d['keyword'])}’</p><h1>{'<br>'.join(map(e, d['headline']))}</h1>{BOWL}<p class=foot>{e(d['region'])} 맛집 {len(d['shops'])}곳</p>"
+    for i, s in enumerate(d["shops"], 1):
+        yield "light", f"<div class=top>{BRAND}<span>{e(d['region'])} {e(d['keyword'])} · {i}/{len(d['shops'])}</span></div><p class=name>{e(s['name'])}</p><h2>{br(s['point'])}</h2><p class=desc>{e(s['desc'])}</p><dl><dt>위치</dt><dd>{e(s['address'])}</dd><dt>영업</dt><dd>{e(s['hours'])}</dd></dl>"
+    li = "".join(f"<li>{e(s['name'])}<span>{e(s['area'])}</span></li>" for s in d["shops"])
+    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><h2 style='margin-top:56px'>저장해 두고<br>골라 가세요</h2><ol>{li}</ol><p class=src>출처: {'<br>'.join(map(e, d['sources']))}<br>영업시간은 바뀔 수 있으니 방문 전에 확인하세요.</p>"
+
+def main(src, out):
+    d = json.loads(Path(src).read_text(encoding="utf-8")); out = Path(out); out.mkdir(parents=True, exist_ok=True)
+    style = css(*THEME[d["region"]])
+    with tempfile.TemporaryDirectory() as t:
+        def shot(item):
+            n, (cls, body) = item
+            h, p = Path(t, f"{n}.html"), Path(t, f"{n}.png")
+            h.write_text(f"<!DOCTYPE html><html lang=ko><meta charset=utf-8><style>{style}</style><body><main class={cls}>{body}</main></body></html>", encoding="utf-8")
+            subprocess.run(["google-chrome", "--headless=new", f"--user-data-dir={t}/profile-{n}", "--no-sandbox", "--hide-scrollbars", "--allow-file-access-from-files",
+                            "--window-size=1080,1500", f"--screenshot={p}", h.as_uri()], check=True, capture_output=True, timeout=60)
+            Image.open(p).convert("RGB").crop((0, 0, 1080, 1350)).save(out / f"card-{n}.jpg", quality=92)
+        with ThreadPoolExecutor(3) as pool:
+            list(pool.map(shot, enumerate(pages(d), 1)))
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])
