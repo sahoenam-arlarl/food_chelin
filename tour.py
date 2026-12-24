@@ -1,6 +1,6 @@
 """tour/query.json의 조건으로 한국관광공사 음식점 정보를 찾아 tour/result.json에 쓴다. 인증키는 출력하지 않는다.
 query.json 예: {"region": "부산", "keywords": ["국밥"], "ids": ["2869618"], "list": false}"""
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import http.client, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 KEY = urllib.parse.unquote(os.environ.get("TOUR_API_KEY", "").strip())  # 인코딩/디코딩 키 모두 허용
@@ -8,13 +8,16 @@ REGION = {"부산": "26", "경기": "41", "서울": "11"}
 
 def call(op, **params):
     q = urllib.parse.urlencode({"serviceKey": KEY, "MobileOS": "ETC", "MobileApp": "card", "_type": "json", "numOfRows": 1000, "pageNo": 1, **params})
-    try:
-        with urllib.request.urlopen(f"https://apis.data.go.kr/B551011/KorService2/{op}?{q}", timeout=30) as r:
-            text = r.read().decode("utf-8")
-    except urllib.error.HTTPError as ex:
-        sys.exit(f"{op}: HTTP {ex.code} {ex.read().decode(errors='replace')[:300].replace(KEY, '***')}")
-    except urllib.error.URLError as ex:
-        sys.exit(f"{op}: 연결 실패 {ex.reason}")
+    for attempt in range(5):  # 서버가 연결을 자주 끊어서 간격을 늘리며 다시 시도한다
+        try:
+            with urllib.request.urlopen(f"https://apis.data.go.kr/B551011/KorService2/{op}?{q}", timeout=30) as r:
+                text = r.read().decode("utf-8")
+            break
+        except urllib.error.HTTPError as ex:
+            if ex.code < 500 or attempt == 4: sys.exit(f"{op}: HTTP {ex.code} {ex.read().decode(errors='replace')[:300].replace(KEY, '***')}")
+        except (OSError, http.client.HTTPException) as ex:
+            if attempt == 4: sys.exit(f"{op}: 연결 실패 {type(ex).__name__}")
+        time.sleep(2 ** attempt)
     time.sleep(0.1)
     try:
         items = json.loads(text)["response"]["body"]["items"]
