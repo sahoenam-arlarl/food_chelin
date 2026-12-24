@@ -6,7 +6,9 @@ on:
     paths: ["tour/query.json"]
 permissions:
   contents: write
-concurrency: tour
+concurrency:
+  group: tour
+  cancel-in-progress: true
 jobs:
   tour:
     runs-on: ubuntu-latest

@@ -1,25 +1,35 @@
 """tour/query.json의 조건으로 한국관광공사 음식점 정보를 찾아 tour/result.json에 쓴다. 인증키는 출력하지 않는다.
 query.json 예: {"region": "부산", "keywords": ["국밥"], "ids": ["2869618"], "list": false}"""
-import http.client, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import http.client, json, os, sys, time, urllib.parse
 from pathlib import Path
 
 KEY = urllib.parse.unquote(os.environ.get("TOUR_API_KEY", "").strip())  # 인코딩/디코딩 키 모두 허용
 REGION = {"부산": "26", "경기": "41", "서울": "11"}
 
+CONN = None
+
 def call(op, **params):
+    """연결을 자주 새로 열면 서버가 막아서, 연결 하나를 계속 쓰고 요청 사이를 띄운다."""
+    global CONN
     q = urllib.parse.urlencode({"serviceKey": KEY, "MobileOS": "ETC", "MobileApp": "card", "_type": "json", "numOfRows": 1000, "pageNo": 1, **params})
-    for attempt in range(10):  # 서버가 연결을 자주 끊어서 간격을 늘리며 다시 시도한다
+    for attempt in range(8):
         try:
-            with urllib.request.urlopen(f"https://apis.data.go.kr/B551011/KorService2/{op}?{q}", timeout=10) as r:
-                text = r.read().decode("utf-8")
-            break
-        except urllib.error.HTTPError as ex:
-            if ex.code < 500 or attempt == 9: sys.exit(f"{op}: HTTP {ex.code} {ex.read().decode(errors='replace')[:300].replace(KEY, '***')}")
+            CONN = CONN or http.client.HTTPSConnection("apis.data.go.kr", timeout=15)
+            CONN.request("GET", f"/B551011/KorService2/{op}?{q}")
+            r = CONN.getresponse()
+            text = r.read().decode("utf-8", "replace")
+            if r.status < 500: break
+            why = f"HTTP {r.status}"
         except (OSError, http.client.HTTPException) as ex:
-            print(f"{op}: {attempt + 1}번째 {type(ex).__name__} {getattr(ex, 'reason', '')}", flush=True)
-            if attempt == 9: sys.exit(f"{op}: 연결 실패 {type(ex).__name__}")
-        time.sleep(min(2 ** attempt, 5))
-    time.sleep(0.1)
+            why = type(ex).__name__
+            CONN.close()
+            CONN = None
+        print(f"{op}: {attempt + 1}번째 시도 실패 ({why})", flush=True)
+        time.sleep(15)
+    else:
+        sys.exit(f"{op}: 연결하지 못했습니다")
+    if r.status != 200: sys.exit(f"{op}: HTTP {r.status} {text[:300].replace(KEY, '***')}")
+    time.sleep(1)
     try:
         items = json.loads(text)["response"]["body"]["items"]
     except (ValueError, KeyError, TypeError):
