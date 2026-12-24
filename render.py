@@ -56,7 +56,7 @@ def main(src, out):
     missing = [s["name"] for s in d["shops"] if not (s.get("store") and s.get("food") and s.get("lat") and s.get("lon"))]
     for s in d["shops"]:
         for k in ("store", "food"):
-            if s.get(k) and s[k].get("license") not in ("Type1", "Type3"): sys.exit(f"{s['name']}: {k} 사진의 이용 유형이 확인되지 않았습니다")
+            if s.get(k) and s[k].get("license") not in ("Type1", "Type3", "Provided"): sys.exit(f"{s['name']}: {k} 사진의 이용 유형이 확인되지 않았습니다")
     if missing and not d.get("sample"):
         sys.exit(f"사진이나 좌표가 없어 만들지 않습니다: {missing}")
     style = css(*THEME[d["region"]])
