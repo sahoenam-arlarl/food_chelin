@@ -12982,6 +12982,921 @@
      "license": "Type3"
     }
    ]
+  },
+  "2830079": {
+   "id": "2830079",
+   "name": "마마경양식",
+   "address": "경기도 파주시 가람로21번길 43 (와동동)",
+   "lat": 37.7360051562,
+   "lon": 126.7517684992,
+   "modified": "20261222013003",
+   "hours": "- 11:00~21:00- 준비시간(평일) 15:20~17:00- 준비시간(주말) 16:00~17:00- 마지막 주문(평일) 14:50, 20:00- 마지막 주문(주말) 15:30, 20:00",
+   "closed": "매주 화요일",
+   "main": "마마정식",
+   "menu": "전복오일파스타 / 핫쉬림프파스타 / 갈비크림리조또 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2830065_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/66/2830066_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/67/2830067_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/68/2830068_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/69/2830069_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2830109": {
+   "id": "2830109",
+   "name": "두경오리농장",
+   "address": "경기도 파주시 돌곶이길 107",
+   "lat": 37.7139960493,
+   "lon": 126.6954032569,
+   "modified": "20261222013003",
+   "hours": "- 매일 10:30~21:30- 마지막 주문 20:30",
+   "closed": "연중무휴",
+   "main": "오리주물럭",
+   "menu": "오리볶음탕 / 능이오리백숙 / 오리육개장 / 오리탕수육 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/06/2830106_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/07/2830107_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/04/2830104_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/05/2830105_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/08/2830108_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2831076": {
+   "id": "2831076",
+   "name": "루미케익",
+   "address": "경기도 파주시 가람로21번길 62-24",
+   "lat": 37.7362360325,
+   "lon": 126.7531414147,
+   "modified": "20261222013003",
+   "hours": "- 매일 11:00 ~ 21:00- 마지막 주문 20:30",
+   "closed": "연중무휴",
+   "main": "버리이어티 세트(케이크 7개)",
+   "menu": "쇼콜라 케이크 / 레어치즈 케이크 / 팥빙수 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/66/2831066_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/67/2831067_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/68/2831068_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/70/2831070_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/69/2831069_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839624": {
+   "id": "2839624",
+   "name": "두둑한한판",
+   "address": "경기도 파주시 광탄면 보광로 646",
+   "lat": 37.7641974683,
+   "lon": 126.9039621265,
+   "modified": "20261222013003",
+   "hours": "- 11:10~21:00- 마지막 주문 20:30",
+   "closed": "설·추석 당일",
+   "main": "한우 모듬한판",
+   "menu": "한우 버섯샤브 / 참송이솥밥 / 수제한돈 양념갈비 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/19/2839619_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/22/2839622_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/23/2839623_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/20/2839620_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/21/2839621_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2842152": {
+   "id": "2842152",
+   "name": "두포리매운탕",
+   "address": "경기도 파주시 파평면 율곡로 833",
+   "lat": 37.9060305863,
+   "lon": 126.8250245435,
+   "modified": "20261222013003",
+   "hours": "[화요일~토요일]- 11:00~21:00- 마지막 주문 20:00[일요일]- 11:00~20:30- 마지막 주문 19:30",
+   "closed": "매주 월요일 (단, 월요일이 공휴일인 경우 정상 영업)",
+   "main": "특 매운탕",
+   "menu": "장어구이 / 쏘가리회 / 잡고기매운탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/2842136_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/2842135_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/38/2842138_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/39/2842139_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/37/2842137_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2853567": {
+   "id": "2853567",
+   "name": "만수옥",
+   "address": "경기도 파주시 돌곶이길 8-49 (서패동)",
+   "lat": 37.7156808028,
+   "lon": 126.6980503421,
+   "modified": "20261222013003",
+   "hours": "- 11:30~21:00- 준비시간 15:00~17:30- 마지막 주문 14:30 / 20:30",
+   "closed": "연중무휴",
+   "main": "프라임 티 본 스테이크",
+   "menu": "우대 갈비 스케이크 / 한우 채끝 스테이크 / 봉골레 파스타 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/52/2853552_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/51/2853551_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/55/2853555_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/53/2853553_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/54/2853554_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2860054": {
+   "id": "2860054",
+   "name": "도가네",
+   "address": "경기도 파주시 조리읍 통일로 412",
+   "lat": 37.7501206075,
+   "lon": 126.8032289618,
+   "modified": "20261222013003",
+   "hours": "- 11:30~21:30- 준비시간(평일) 15:30~16:30",
+   "closed": "연중무휴",
+   "main": "상황버섯 능이 전복 백숙",
+   "menu": "버섯로스 / 로스구이 / 오리탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/47/2860047_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/49/2860049_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/2860048_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/51/2860051_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/50/2860050_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2869416": {
+   "id": "2869416",
+   "name": "메주꽃",
+   "address": "경기도 파주시 탄현면 새오리로339번길 16",
+   "lat": 37.8131587081,
+   "lon": 126.690660557,
+   "modified": "20261222013003",
+   "hours": "[평일]- 11:00~16:00- 마지막 주문 15:00[주말]- 11:00~19:30- 준비시간 15:00~16:00- 마지막 주문 18:30",
+   "closed": "매주 월요일, 화요일",
+   "main": "메주꽃 소반",
+   "menu": "",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2869400_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2869401_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/2869397_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/98/2869398_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/2869399_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2735333": {
+   "id": "2735333",
+   "name": "갈릴리농원 본관",
+   "address": "경기도 파주시 탄현면 방촌로 1196",
+   "lat": 37.8355043119,
+   "lon": 126.7456976445,
+   "modified": "20261222013002",
+   "hours": "- 평일 11:00~21:00 (마지막 주문 20:00)- 주말 10:30~22:00 (마지막 주문 21:00)",
+   "closed": "연중무휴",
+   "main": "장어구이",
+   "menu": "생장어 1kg(포장가능)",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/92/2735292_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/90/2735290_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/2735294_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/88/2735288_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/87/2735287_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2746651": {
+   "id": "2746651",
+   "name": "꼿그이",
+   "address": "경기도 파주시 지목로 82-1 (문발동)",
+   "lat": 37.7253166843,
+   "lon": 126.6997254997,
+   "modified": "20261222013002",
+   "hours": "- 11:00~21:30- 준비시간 15:00~17:00- 마지막 주문 20:30",
+   "closed": "매주 화요일, 설·추석 연휴",
+   "main": "간장게장 정식",
+   "menu": "양념게장 정식 / 꽃게탕 / 게장 비빔밥 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/08/2746608_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/11/2746611_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/40/2746640_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/09/2746609_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2846052": {
+   "id": "2846052",
+   "name": "가드너스",
+   "address": "경기도 파주시 탄현면 헤이리마을길 59-52",
+   "lat": 37.7896490924,
+   "lon": 126.6961135538,
+   "modified": "20261222013002",
+   "hours": "10:00~21:30",
+   "closed": "매주 화요일",
+   "main": "쪽파와 크림치즈빵",
+   "menu": "소금빵 / 레몬 파운드 케이크 / 맘모스빵 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/2846028_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/24/2846024_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/2846025_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/26/2846026_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/2846027_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "3057783": {
+   "id": "3057783",
+   "name": "오프더라인",
+   "address": "경기도 파주시 탄현면 새오리로161번길 13-36",
+   "lat": 37.797918393,
+   "lon": 126.6855533484,
+   "modified": "20261222013002",
+   "hours": "10:00~19:00 (라스트오더 18:30)",
+   "closed": "연중무휴",
+   "main": "스페셜 플래터",
+   "menu": "포르마지 피자 / 아메리카노 / 디저트 / 양식 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/3047736_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/3047733_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/3047732_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/3047735_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/3047731_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/3047734_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2855817": {
+   "id": "2855817",
+   "name": "DMZ장단콩두부마을",
+   "address": "경기도 파주시 탄현면 평화로 902",
+   "lat": 37.7861379598,
+   "lon": 126.6896433996,
+   "modified": "20261222013001",
+   "hours": "매일 09:00~22:00",
+   "closed": "연중무휴",
+   "main": "소고기두부전골",
+   "menu": "된장정식 / 콩비지정식 / 순두부정식 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/07/2855807_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/09/2855809_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/10/2855810_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2603467": {
+   "id": "2603467",
+   "name": "헤세의 정원",
+   "address": "경기도 양주시 장흥면 호국로550번길 111",
+   "lat": 37.7159230979,
+   "lon": 126.9803180651,
+   "modified": "20261221150622",
+   "hours": "[레스토랑 헤세]\n- 11:00~21:00 (마지막 주문 20:00)\n[카페 헤세]\n- 10:30~20:00 (마지막 주문 19:30) \n[네이처독(애견카페)]\n- 11:00~19:00",
+   "closed": "[레스토랑 헤세/카페 헤세] - 연중무휴[네이처독(애견카페)] - 매주 첫째 주 월요일 (단, 공휴일 정상운영)",
+   "main": "바베큐 샘플러",
+   "menu": "안심 스테이크 / 토마호크 스테이크 / 북유럽의 아침 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/75/2603475_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/73/2603473_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/70/2603470_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/72/2603472_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/71/2603471_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/74/2603474_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/69/2603469_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/68/2603468_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2873199": {
+   "id": "2873199",
+   "name": "여내울 수월정",
+   "address": "경기도 여주시 명품1로 87 (연라동)",
+   "lat": 37.2469450262,
+   "lon": 127.6113253495,
+   "modified": "20261221101300",
+   "hours": "- 11:00~21:00- 준비시간 15:00~17:00- 마지막 주문 20:00",
+   "closed": "매주 화요일",
+   "main": "수월정 진짓상",
+   "menu": "세종대왕 진짓상 / 바른진짓상 / 어린이진짓상 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/87/2873187_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/88/2873188_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/90/2873190_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2738700": {
+   "id": "2738700",
+   "name": "궁뜰 맛있는 발효밥상",
+   "address": "경기도 광주시 도척면 궁평하천길 38",
+   "lat": 37.339830413,
+   "lon": 127.3356501092,
+   "modified": "20261221094558",
+   "hours": "- 11:00~20:30\n- 준비시간 15:00~16:30\n- 마지막 주문 19:00",
+   "closed": "매주 월요일 (단, 월요일이 공휴일인 경우 그 다음 날)",
+   "main": "궁뜰 비빔쌈밥",
+   "menu": "맛있는 발효(게장)밥상 / 발효 바베큐밥상 / 발효요리 VIP 밥상 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/12/2740812_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/14/2740814_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/11/2740811_image2_1.png",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2760813": {
+   "id": "2760813",
+   "name": "한옥반점",
+   "address": "경기도 성남시 분당구 새마을로51번길 2",
+   "lat": 37.383449859,
+   "lon": 127.1364862777,
+   "modified": "20261220013001",
+   "hours": "[월요일~금요일]- 11:00~22:00 - 준비시간 15:30~17:00- 마직막 주문 20:40[토요일]- 11:00~22:00- 마지막 주문 20:40[일요일]- 11:00~20:30- 마지막 주문 19:10",
+   "closed": "연중무휴",
+   "main": "샤오롱바오",
+   "menu": "새우쇼마이 / 새우만두 / 유린지 / 깐풍기 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2760800_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/2760803_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/05/2760805_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2760801_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/04/2760804_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2838315": {
+   "id": "2838315",
+   "name": "숲마루",
+   "address": "경기도 용인시 수지구 동천로 233-1 (동천동)",
+   "lat": 37.3371938158,
+   "lon": 127.0781283939,
+   "modified": "20261220013001",
+   "hours": "토요일, 일요일 10:00~17:00",
+   "closed": "매주 월요일~금요일※월요일이 공휴일인 경우 정상영업",
+   "main": "로제누들떡볶이",
+   "menu": "아메리카노 / 홍천농부 유기농 오미자 / 에스프레소 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2838300_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2838301_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/02/2838302_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/2838303_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/2838299_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2628989": {
+   "id": "2628989",
+   "name": "미락복집(미락복지리매운탕)",
+   "address": "경기도 성남시 분당구 구미로9번길 25 (구미동)",
+   "lat": 37.3403806828,
+   "lon": 127.1099411085,
+   "modified": "20261218174150",
+   "hours": "- 평일 11:00~21:00 (마지막 주문 20:30)- 토요일 11:00~15:00 (마지막 주문 14:30)",
+   "closed": "매주 일요일 / 1월 1일",
+   "main": "참복찜",
+   "menu": "참복지리 / 참복매운탕 / 참복 불고기 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/89/2629089_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/88/2629088_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/86/2629086_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2629006": {
+   "id": "2629006",
+   "name": "송할머니옻닭",
+   "address": "경기도 수원시 권선구 정조로 423 (세류동)",
+   "lat": 37.2471929493,
+   "lon": 127.0132751963,
+   "modified": "20261218173713",
+   "hours": "10:00~21:00 (마지막 주문 20:30)",
+   "closed": "매주 일요일",
+   "main": "옻닭",
+   "menu": "",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/04/2629104_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2629101_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2629100_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/02/2629102_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2635044": {
+   "id": "2635044",
+   "name": "보리굴비마을",
+   "address": "경기도 시흥시 동서로857번길 28-22 (물왕동)",
+   "lat": 37.385951999,
+   "lon": 126.8401532404,
+   "modified": "20261218173014",
+   "hours": "11:00~21:00",
+   "closed": "연중무휴",
+   "main": "고추장굴비 비빔밥",
+   "menu": "찐보리굴비 / 더덕구이 / 보리굴비구이 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2635279_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/2635281_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/75/2635275_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/76/2635276_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2733411": {
+   "id": "2733411",
+   "name": "담원두부마을",
+   "address": "경기도 광명시 밤일로 27 (하안동)",
+   "lat": 37.4521630447,
+   "lon": 126.8612469111,
+   "modified": "20261218145537",
+   "hours": "10:30~22:00",
+   "closed": "연중무휴",
+   "main": "두부정식 A",
+   "menu": "전통 순두부 / 해물 순두부 / 매생이순두부 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/83/2747083_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/84/2747084_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/2747081_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2747079_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2733409": {
+   "id": "2733409",
+   "name": "구름산추어탕",
+   "address": "경기도 광명시 범안로 964-5 (하안동)",
+   "lat": 37.4571729153,
+   "lon": 126.8716959691,
+   "modified": "20261218145245",
+   "hours": "10:00~21:00 (마지막 주문 20:20)",
+   "closed": "연중무휴",
+   "main": "추어탕",
+   "menu": "통추어탕 / 전복추어탕 / 산야초보쌈 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/62/2777862_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/60/2777860_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/66/2777866_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/63/2777863_image2_1.jpeg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2736705": {
+   "id": "2736705",
+   "name": "건업리 보리밥",
+   "address": "경기도 광주시 곤지암읍 광여로 841",
+   "lat": 37.3874110912,
+   "lon": 127.4065711885,
+   "modified": "20261218143340",
+   "hours": "07:00~21:00 (마지막 주문 20:50)",
+   "closed": "연중무휴",
+   "main": "영양솥밥",
+   "menu": "보리밥 / 보리굴비정식 / 건업리특정식 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/77/2750677_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/78/2750678_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/82/2750682_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2750679_image2_1.png",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2737366": {
+   "id": "2737366",
+   "name": "퓨전굽는삼계탕",
+   "address": "경기도 시흥시 동서로168번길 71-1 (월곶동)",
+   "lat": 37.3771259363,
+   "lon": 126.7651898111,
+   "modified": "20261218143026",
+   "hours": "[평일]- 11:30~15:00- 마지막 주문 14:00[주말]- 11:30~20:00- 준비시간 15:30~16:30- 마지막 주문 19:00",
+   "closed": "매주 월요일",
+   "main": "오리지널 굽는삼계탕",
+   "menu": "눈꽃 굽는삼계탕",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/09/2737109_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/10/2737110_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/08/2737108_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
   }
  }
 }
