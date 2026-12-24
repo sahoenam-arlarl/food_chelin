@@ -6,7 +6,7 @@ from ig import ApiError, call, find_account
 
 KST = timezone(timedelta(hours=9))
 SLOTS = {"busan": (9, 0), "gyeonggi": (11, 30), "seoul": (17, 0)}
-EARLY, LATE = timedelta(minutes=45), timedelta(hours=2)  # 이 범위를 벗어난 지역은 발행하지 않는다
+EARLY, LATE = timedelta(minutes=60), timedelta(hours=2)  # 이 범위를 벗어난 지역은 발행하지 않는다
 
 def wait(base, container):
     for _ in range(30):

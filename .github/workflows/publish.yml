@@ -10,7 +10,7 @@ concurrency: publish
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 90
     steps:
       # 재실행해도 최신 posted.json을 보도록 항상 main을 받는다 (중복 발행 방지)
       - uses: actions/checkout@v4
