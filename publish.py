@@ -2,6 +2,7 @@
 import json, os, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+import history
 from ig import ApiError, call, find_account
 
 KST = timezone(timedelta(hours=9))
@@ -26,6 +27,7 @@ def due(now):
 
 def publish(folder, at, base, uid, raw):
     images = sorted(folder.glob("card-[0-9]*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
+    if bad := history.problems(json.loads((folder / "data.json").read_text(encoding="utf-8"))): sys.exit("\n".join(bad))
     if not 2 <= len(images) <= 10: sys.exit(f"{folder}: 이미지는 2~10장이어야 합니다 (현재 {len(images)}장)")
     children = [call(base, f"{uid}/media", image_url=f"{raw}/{p.as_posix()}", is_carousel_item="true")["id"] for p in images]
     for c in children: wait(base, c)
@@ -40,6 +42,7 @@ def publish(folder, at, base, uid, raw):
         posted["permalink"] = call(base, f"{posted['id']}?fields=permalink")["permalink"]
         done.write_text(json.dumps(posted))
     except (ApiError, KeyError) as e: print("게시물 주소 확인 실패:", e)
+    history.record(folder, posted.get("permalink", ""))
     print("발행 완료:", folder, posted)
 
 def main():

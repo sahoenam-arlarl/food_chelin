@@ -4,6 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
 
+import history
 import mapimg
 
 HERE = Path(__file__).resolve().parent
@@ -53,6 +54,8 @@ def pages(d, base, maps):
 
 def main(src, out):
     d = json.loads(Path(src).read_text(encoding="utf-8")); out = Path(out); out.mkdir(parents=True, exist_ok=True)
+    if not d.get("sample") and (bad := history.problems(d)):
+        sys.exit("\n".join(bad))
     missing = [s["name"] for s in d["shops"] if not (s.get("store") and s.get("food") and s.get("lat") and s.get("lon"))]
     for s in d["shops"]:
         for k in ("store", "food"):

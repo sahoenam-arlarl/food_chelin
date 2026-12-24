@@ -3,6 +3,8 @@ query.json 예: {"region": "부산", "keywords": ["국밥"], "ids": ["2869618"],
 import http.client, json, os, sys, time, urllib.parse
 from pathlib import Path
 
+import history
+
 KEY = urllib.parse.unquote(os.environ.get("TOUR_API_KEY", "").strip())  # 인코딩/디코딩 키 모두 허용
 REGION = {"부산": "26", "경기": "41", "서울": "11"}
 
@@ -50,10 +52,12 @@ def main():
     ids = list(q.get("ids", []))
     for k in q.get("keywords", []):
         ids += [x["contentid"] for x in call("searchKeyword2", keyword=k, contentTypeId=39, lDongRegnCd=region)]
+    used = {r["id"] for r in history.rows()}
+    ids = [i for i in ids if i not in used]  # 이미 소개한 가게는 뺀다
     print(f"후보 {len(ids)}곳", flush=True)
     out = {"query": q, "shops": [detail(c) for c in list(dict.fromkeys(ids))[:q.get("limit", 20)]]}
     if q.get("list"):  # 사진이 있는 가게만
-        out["list"] = [[x["contentid"], x["title"], x["addr1"], x["cpyrhtDivCd"]] for x in call("areaBasedList2", contentTypeId=39, lDongRegnCd=region) if x.get("firstimage")]
+        out["list"] = [[x["contentid"], x["title"], x["addr1"], x["cpyrhtDivCd"]] for x in call("areaBasedList2", contentTypeId=39, lDongRegnCd=region) if x.get("firstimage") and x["contentid"] not in used]
     print(f"음식점 {len(out['shops'])}곳, 목록 {len(out.get('list', []))}곳")
 
 if __name__ == "__main__":
