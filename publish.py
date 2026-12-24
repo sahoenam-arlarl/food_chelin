@@ -11,7 +11,7 @@ EARLY, LATE = timedelta(minutes=60), timedelta(hours=2)  # 이 범위를 벗어�
 
 def caption_problems(text):
     tags = re.findall(r"#\w+", text)
-    out = [] if 1 <= len(tags) <= 5 else [f"해시태그는 1~5개여야 합니다 (현재 {len(tags)}개)"]
+    out = [] if len(set(tags)) == len(tags) == 5 else [f"해시태그는 서로 다른 5개여야 합니다 (현재 {len(tags)}개)"]
     return out if "팔로우" in text else out + ["팔로우 안내가 없습니다"]
 
 def wait(base, container):
