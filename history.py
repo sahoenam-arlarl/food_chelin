@@ -14,6 +14,7 @@ def problems(d):
     """가게가 3곳 미만이거나, 카드 안에서 또는 예전 게시와 겹치면 이유를 돌려준다."""
     out, past = [], rows()
     ids, names = {r["id"] for r in past}, {norm(r["name"]) for r in past}
+    if d.get("sample"): out.append("샘플 카드는 게시할 수 없습니다")
     if not 3 <= len(d["shops"]) <= 8: out.append(f"가게는 3~8곳이어야 합니다 (현재 {len(d['shops'])}곳)")
     for s in d["shops"]:
         if not s.get("id"): out.append(f"{s['name']}: 관광공사 id가 없습니다")
