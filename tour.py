@@ -52,8 +52,8 @@ def main():
         ids += [x["contentid"] for x in call("searchKeyword2", keyword=k, contentTypeId=39, lDongRegnCd=region)]
     print(f"후보 {len(ids)}곳", flush=True)
     out = {"query": q, "shops": [detail(c) for c in list(dict.fromkeys(ids))[:q.get("limit", 20)]]}
-    if q.get("list"): out["list"] = [[x["contentid"], x["title"], x["addr1"]] for x in call("areaBasedList2", contentTypeId=39, lDongRegnCd=region)]
-    Path("tour/result.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    if q.get("list"):  # 사진이 있는 가게만
+        out["list"] = [[x["contentid"], x["title"], x["addr1"], x["cpyrhtDivCd"]] for x in call("areaBasedList2", contentTypeId=39, lDongRegnCd=region) if x.get("firstimage")]
     print(f"음식점 {len(out['shops'])}곳, 목록 {len(out.get('list', []))}곳")
 
 if __name__ == "__main__":

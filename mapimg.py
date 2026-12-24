@@ -2,7 +2,7 @@
 import io, math, urllib.request
 from PIL import Image, ImageDraw
 
-def make(lat, lon, out, size=500, zoom=16):
+def make(lat, lon, out, size=640, zoom=16):
     n = 2 ** zoom * 256
     cx = (lon + 180) / 360 * n
     cy = (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n
