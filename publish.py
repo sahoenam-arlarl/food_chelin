@@ -1,5 +1,5 @@
 """posts/<오늘>-<지역>/ 의 카드를 정해진 시각에 캐러셀로 발행한다. posted.json이 있으면 건너뛴다."""
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import history
@@ -8,6 +8,11 @@ from ig import ApiError, call, find_account
 KST = timezone(timedelta(hours=9))
 SLOTS = {"busan": (9, 0), "gyeonggi": (11, 30), "seoul": (17, 0)}
 EARLY, LATE = timedelta(minutes=60), timedelta(hours=2)  # 이 범위를 벗어난 지역은 발행하지 않는다
+
+def caption_problems(text):
+    tags = re.findall(r"#\w+", text)
+    out = [] if 1 <= len(tags) <= 5 else [f"해시태그는 1~5개여야 합니다 (현재 {len(tags)}개)"]
+    return out if "팔로우" in text else out + ["팔로우 안내가 없습니다"]
 
 def wait(base, container):
     for _ in range(30):
@@ -29,9 +34,10 @@ def publish(folder, at, base, uid, raw):
     images = sorted(folder.glob("card-[0-9]*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
     if bad := history.problems(json.loads((folder / "data.json").read_text(encoding="utf-8"))): sys.exit("\n".join(bad))
     if not 2 <= len(images) <= 10: sys.exit(f"{folder}: 이미지는 2~10장이어야 합니다 (현재 {len(images)}장)")
+    caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
+    if bad := caption_problems(caption): sys.exit("\n".join(bad))
     children = [call(base, f"{uid}/media", image_url=f"{raw}/{p.as_posix()}", is_carousel_item="true")["id"] for p in images]
     for c in children: wait(base, c)
-    caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
     parent = call(base, f"{uid}/media", media_type="CAROUSEL", children=",".join(children), caption=caption)["id"]
     wait(base, parent)
     time.sleep(max(0, (at - datetime.now(KST)).total_seconds()))  # 준비를 마친 뒤 정시까지 기다린다

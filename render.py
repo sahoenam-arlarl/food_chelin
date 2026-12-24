@@ -34,12 +34,13 @@ h2{{font-size:92px;line-height:1.2;font-weight:900;letter-spacing:-3px}}
 .bowl{{width:660px;position:absolute;right:84px;bottom:150px}}.foot{{margin-top:auto;font-size:34px}}
 .name{{font-size:52px;font-weight:700;color:var(--b);margin:60px 0 24px}}.desc{{font-size:44px;line-height:1.5;margin-top:44px}}
 dl{{margin-top:auto;border-top:4px solid var(--b);padding-top:36px;display:grid;grid-template-columns:130px 1fr;gap:22px;font-size:38px;line-height:1.4}}
-dt{{font-weight:700;color:var(--b)}}ol{{list-style:none;padding:0;margin-top:48px}}li{{font-size:48px;font-weight:700;padding:32px 0;border-bottom:2px solid #ffffff44}}
+dt{{font-weight:700;color:var(--b)}}ol{{list-style:none;padding:0;margin-top:28px}}li{{font-size:48px;font-weight:700;padding:22px 0;border-bottom:2px solid #ffffff44}}
 li span{{display:block;font-size:34px;font-weight:500;opacity:.8;margin-top:8px}}.shop{{padding-bottom:0}}.photo{{position:absolute;left:0;top:200px;width:1080px;height:362px;display:grid;grid-template-columns:1fr 1fr;gap:8px}}figure{{position:relative;height:362px;background:#EFE7D6;display:grid;place-items:center;font-size:40px;color:#7a705c;overflow:hidden}}
 .photo img{{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}}.credit{{position:absolute;right:60px;top:574px;font-size:24px;color:#6b6250}}small{{position:absolute;right:0;bottom:0;background:#000000a6;color:#fff;font-size:24px;padding:6px 14px}}
 .info{{position:absolute;left:60px;right:60px;top:650px;height:620px;display:grid;grid-template-columns:1fr 440px;gap:40px}}.info .name{{margin:0 0 22px;font-size:52px}}
 .point{{font-size:50px;font-weight:900;line-height:1.3;letter-spacing:-1px}}.addr{{font-size:32px;line-height:1.55;margin-top:32px}}
-.map{{position:relative;height:620px;border-radius:20px;overflow:hidden}}.map img{{width:100%;height:100%;object-fit:cover}}.map small{{font-size:19px;padding:4px 10px}}.src{{margin-top:auto;font-size:30px;line-height:1.6;opacity:.85}}"""
+.map{{position:relative;height:620px;border-radius:20px;overflow:hidden}}.map img{{width:100%;height:100%;object-fit:cover}}.map small{{font-size:19px;padding:4px 10px}}.many li{{font-size:34px;padding:12px 0}}.many li span{{display:inline;font-size:26px;margin-left:16px}}
+.follow{{margin-top:44px;background:var(--a);color:#1d1d1b;border-radius:24px;padding:32px 36px;font-size:32px}}.follow b{{display:block;font-size:46px;font-weight:900;letter-spacing:-1px;margin-bottom:8px}}.src{{margin-top:auto;font-size:30px;line-height:1.6;opacity:.85}}"""
 
 def pages(d, base, maps):
     tag = "샘플" if d.get("sample") else d["date"]
@@ -50,7 +51,7 @@ def pages(d, base, maps):
         credit = "왼쪽 가게 · 오른쪽 음식 | 사진: " + ", ".join(dict.fromkeys(e(s[k]["credit"]) for k in ("store", "food") if s.get(k)))
         yield "light shop", f"<div class=top>{BRAND}<span>{e(d['region'])} {e(d['keyword'])} · {i}/{len(d['shops'])}</span></div><div class=photo>{photo}</div><p class=credit>{credit}</p><div class=info><div><p class=name>{e(s['name'])}</p><p class=point>{br(s['point'])}</p><p class=addr>{e(s['address'])}<br>{e(s['hours'])}</p></div><div class=map><img src='{(maps / f'{i}.jpg').as_uri()}'><small>© OpenStreetMap</small></div></div>"
     li = "".join(f"<li>{e(s['name'])}<span>{e(s['area'])}</span></li>" for s in d["shops"])
-    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><h2 style='margin-top:56px'>저장해 두고<br>골라 가세요</h2><ol>{li}</ol><p class=src>출처: {'<br>'.join(map(e, d['sources']))}<br>영업시간은 바뀔 수 있으니 방문 전에 확인하세요.</p>"
+    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><h2 style='margin-top:56px'>저장해 두고<br>골라 가세요</h2><ol class={'many' if len(d['shops']) > 3 else 'few'}>{li}</ol><div class=follow><b>팔로우하고 매일 맛집 소식 받으세요</b><span>{HANDLE} · 아침 부산 · 점심 경기 · 저녁 서울</span></div><p class=src>출처: {'<br>'.join(map(e, d['sources']))}<br>영업시간은 바뀔 수 있으니 방문 전에 확인하세요.</p>"
 
 def main(src, out):
     d = json.loads(Path(src).read_text(encoding="utf-8")); out = Path(out); out.mkdir(parents=True, exist_ok=True)

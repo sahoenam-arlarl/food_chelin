@@ -11,7 +11,8 @@
    - 사용자는 네이버 업체 등록 사진을 쓰길 원했지만 작업 환경에서 네이버 지도 접속이 차단된다. 우회하지 않는다. 사용자가 직접 보내 준 사진은 `"license": "Provided"`와 출처를 적어 쓴다.
    - 지도는 오픈스트리트맵이다. 가게마다 `lat`, `lon`을 넣고 핀이 주소와 맞는지 확인한다.
 4. `output/YYYY-MM-DD-지역/data.json`을 samples/busan/data.json 형식으로 쓰되 `sample`은 뺀다. 가게마다 `"store"`와 `"food"`에 `{"file": "store-1.jpg", "credit": "한국관광공사", "license": "Type3"}`를 넣고 사진 파일을 같은 폴더에 둔다. headline은 한 줄 7자, point는 한 줄 10자 안팎.
-5. `python3 render.py <data.json> <같은 폴더>` 실행 후 카드 5장을 눈으로 확인한다. 로고와 @food_chelin은 모든 장에 자동으로 들어간다.
+5. `caption.txt`: 첫 줄 요약, 가게별 상호·주소·영업시간, 사진 출처(한국관광공사)와 지도 출처(OpenStreetMap), 팔로우 안내, 해시태그 순서로 쓴다. 팔로우 안내는 "매일 아침 부산, 점심 경기, 저녁 서울 맛집을 올려요. @food_chelin 팔로우하고 놓치지 마세요!"처럼 쓴다. 해시태그는 **최대 5개**이고 지역, 메뉴, 지역+맛집처럼 게시물에 맞는 것만 고른다. 어기면 발행이 멈춘다.
+6. `python3 render.py <data.json> <같은 폴더>` 실행 후 카드 5장을 눈으로 확인한다. 로고와 @food_chelin은 모든 장에 자동으로 들어간다.
 
 ## 인스타그램 발행 (Meta 공식 API)
 저장소는 공개여야 한다(Meta가 이미지 주소로 카드를 가져간다). Secrets에 `FOOD_CHELIN_IG_ACCESS_TOKEN`이 필요하고, 값은 채팅에 적지 않는다. 연결 확인은 Actions > check-token.
