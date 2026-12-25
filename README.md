@@ -17,3 +17,6 @@
 ## 인스타그램 발행 (Meta 공식 API)
 저장소는 공개여야 한다(Meta가 이미지 주소로 카드를 가져간다). Secrets에 `FOOD_CHELIN_IG_ACCESS_TOKEN`이 필요하고, 값은 채팅에 적지 않는다. 연결 확인은 Actions > check-token.
 결과를 `posts/YYYY-MM-DD-busan|gyeonggi|seoul/`에 card-*.jpg, data.json, caption.txt로 넣어 main에 푸시하면 publish가 정시(09:00, 11:30, 17:00)에 올린다. 정시 60분 전부터 2시간 뒤까지만 발행한다.
+
+## 텔레그램 알림
+publish가 끝나면 notify.py가 `[푸드슐랭]`을 붙여 성공 시 주제와 게시물 링크, 실패 시 실행 기록 링크를 보낸다. 올릴 카드가 없던 실행은 알리지 않는다. 시크릿은 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`이다. 시험은 Actions > notify-test.
