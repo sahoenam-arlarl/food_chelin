@@ -13897,6 +13897,1001 @@
      "license": "Type3"
     }
    ]
+  },
+  "2741627": {
+   "id": "2741627",
+   "name": "명태덕장",
+   "address": "경기도 김포시 김포한강11로331번길 137 (운양동)",
+   "lat": 37.6606428675,
+   "lon": 126.6811839597,
+   "modified": "20261218141939",
+   "hours": "11:00~21:40",
+   "closed": "연중무휴",
+   "main": "시래기, 감자, 매콤 명태조림",
+   "menu": "동태탕 / 꼬막숙회 초무침 / 갑오징어 볶음 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/49/2742349_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/42/2742342_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/45/2742345_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2742115": {
+   "id": "2742115",
+   "name": "푸주옥 본점",
+   "address": "경기도 광주시 신현로 53 (신현동)",
+   "lat": 37.3609555621,
+   "lon": 127.1528094142,
+   "modified": "20261218141314",
+   "hours": "00:00~24:00",
+   "closed": "연중무휴",
+   "main": "설렁탕",
+   "menu": "특설렁탕 / 꼬리 곰탕 / 내장 특곰탕 / 무릎도가니탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2745465_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/59/2745459_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/63/2745463_image2_1.png",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2747096": {
+   "id": "2747096",
+   "name": "고기랑",
+   "address": "경기도 수원시 팔달구 권광로196번길 49 (인계동)",
+   "lat": 37.2645157966,
+   "lon": 127.0359012095,
+   "modified": "20261218133054",
+   "hours": "[평일]- 11:00~23:00- 준비시간 15:00~16:30- 마지막 주문 21:40[토요일]- 11:00~23:00- 마지막 주문 21:40[일요일]- 11:00~22:00- 마지막 주문 20:40",
+   "closed": "연중무휴",
+   "main": "한돈 생삼겹살",
+   "menu": "한돈 수제돼지갈비 / 한돈 생목살 / 흑우 소갈비살 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/73/2747173_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/72/2747172_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/77/2747177_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/71/2747171_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2816163": {
+   "id": "2816163",
+   "name": "디스케이프",
+   "address": "경기도 고양시 덕양구 대장길 99 (대장동)",
+   "lat": 37.6439515406,
+   "lon": 126.821626539,
+   "modified": "20261218132201",
+   "hours": "- 10:00~22:00- 마지막 주문 21:30",
+   "closed": "둘째주, 넷째주 화요일",
+   "main": "D 라뗴",
+   "menu": "D 아포가토 / 포카치아 / D 콜드브루 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/45/4278445_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/44/4278444_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/43/4278443_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/42/4278442_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/41/4278441_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/40/4278440_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/39/4278439_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/38/4278438_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/37/4278437_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/4278436_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/46/4278446_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2838402": {
+   "id": "2838402",
+   "name": "드발롱",
+   "address": "경기도 파주시 광탄면 보광로 1524-11",
+   "lat": 37.8127528081,
+   "lon": 126.8679268921,
+   "modified": "20261217170419",
+   "hours": "- 10:00~18:30- 마지막 주문 18:00",
+   "closed": "설날·추석 당일",
+   "main": "브루잉커피",
+   "menu": "드발롱 아인슈페너 / 드발롱 라떼 / 두바이 초코 라떼 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/96/2838396_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/2838397_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/2838393_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/2838394_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/2838395_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2876432": {
+   "id": "2876432",
+   "name": "대치순대국",
+   "address": "경기도 부천시 원미구 부일로199번길 56 (상동)",
+   "lat": 37.4908422591,
+   "lon": 126.752244956,
+   "modified": "20261217170248",
+   "hours": "[월요일~토요일]- 09:00~21:00- 준비시간 15:00~16:30[일요일]- 10:00~21:30- 준비시간 15:00~16:30- 마지막 주문 21:00",
+   "closed": "연중무휴",
+   "main": "순대국",
+   "menu": "내장순대국 / 술국 / 모듬수육 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/4271231_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/39/4271239_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/4271233_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/30/4271230_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/4271232_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2841379": {
+   "id": "2841379",
+   "name": "나인식양평해장국",
+   "address": "경기도 부천시 원미구 길주로 634 (춘의동)",
+   "lat": 37.5058002818,
+   "lon": 126.8126634266,
+   "modified": "20261217165938",
+   "hours": "- 06:00~21:00- 마지막 주문 20:20",
+   "closed": "연중무휴",
+   "main": "해장국",
+   "menu": "선지해장국 / 소고기국밥 / 내장탕 / 해내탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/10/4271210_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/08/4271208_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/09/4271209_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/11/4271211_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/07/4271207_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2760769": {
+   "id": "2760769",
+   "name": "정통춘천닭갈비",
+   "address": "경기도 성남시 분당구 내정로119번길 15 (정자동)",
+   "lat": 37.3717331786,
+   "lon": 127.1139914717,
+   "modified": "20261217160653",
+   "hours": "[평일]- 11:00~22:00- 준비시간 15:00~17:00- 마지막 주문 14:00 / 20:30[주말]- 11:00~22:00- 준비시간 16:00~16:30- 마지막 주문 15:00 / 20:30",
+   "closed": "연중무휴",
+   "main": "정통닭갈비",
+   "menu": "",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/2760831_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2760832_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2760834_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/2760828_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2747109": {
+   "id": "2747109",
+   "name": "기와집",
+   "address": "경기도 수원시 권선구 서수원로594번길 251 (입북동)",
+   "lat": 37.2857142604,
+   "lon": 126.9584159661,
+   "modified": "20261217160241",
+   "hours": "- 11:00~21:30- 마지막 주문 21:00",
+   "closed": "연중무휴",
+   "main": "풍천민물장어구이",
+   "menu": "1++한우등심 / 육회 / 장어탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/98/2747198_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/2747199_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/91/2747191_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/92/2747192_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/2747195_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2770788": {
+   "id": "2770788",
+   "name": "카페언트",
+   "address": "경기도 과천시 남태령옛길 97 (과천동)",
+   "lat": 37.4541342151,
+   "lon": 126.991494201,
+   "modified": "20261217154437",
+   "hours": "09:00~20:00  (마지막 주문 19:30)",
+   "closed": "연중무휴",
+   "main": "까눌레",
+   "menu": "아메리카노 / 히비스커스 / 밀크티 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/73/2771573_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/68/2771568_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2771565_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/60/2771560_image2_1.jpeg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2742205": {
+   "id": "2742205",
+   "name": "청기와오리촌",
+   "address": "경기도 부천시 오정구 역곡로344번길 13 (작동)",
+   "lat": 37.5151551454,
+   "lon": 126.8139489882,
+   "modified": "20261217153722",
+   "hours": "- 12:00~21:30- 마지막 주문 20:50",
+   "closed": "매주 월요일 (단, 월요일이 공휴일인 경우 정상영업)",
+   "main": "연잎 진흙구이",
+   "menu": "한방능이오리백숙 / 유황오리주물럭 / 유황오리로스 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/4270879_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/73/4270873_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/72/4270872_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/71/4270871_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/70/4270870_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2838347": {
+   "id": "2838347",
+   "name": "청정칼국수수제비전문점 본점",
+   "address": "경기도 부천시 상일로145번길 42",
+   "lat": 37.4927630873,
+   "lon": 126.7591171669,
+   "modified": "20261217153245",
+   "hours": "- 11:00~21:00- 마지막 주문 20:30",
+   "closed": "설·추석 전날 및 당일",
+   "main": "바지락 칼국수",
+   "menu": "들깨수제비 / 팥 옹심이 / 만두 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/4271201_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/4271200_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/4271199_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/98/4271198_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/4271197_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "816273": {
+   "id": "816273",
+   "name": "남궁",
+   "address": "경기도 고양시 일산서구 일산로 682 (대화동)",
+   "lat": 37.6821187735,
+   "lon": 126.7535618333,
+   "modified": "20261217102759",
+   "hours": "[평일]- 11:00~21:50- 준비시간 15:00~16:30- 마지막 주문 21:00[주말]- 11:00~21:40- 마지막 주문 20:50",
+   "closed": "연중무휴",
+   "main": "30시그니처 특별코스",
+   "menu": "환상특선 / 대망 / 남궁8대진미 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/02/2926702_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2926701_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2926700_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/2926699_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/2926703_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2863931": {
+   "id": "2863931",
+   "name": "대부도손칼국수",
+   "address": "경기도 안산시 단원구 대선로 81 (대부북동)",
+   "lat": 37.2645447887,
+   "lon": 126.5696416623,
+   "modified": "20261217084830",
+   "hours": "10:00~19:40 (마지막 주문 19:00)",
+   "closed": "매주 수요일 / 명절 당일",
+   "main": "바지락손칼국수",
+   "menu": "들깨칼국수 / 철판주꾸미 / 파전 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/22/2863922_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/24/2863924_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/2863925_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/26/2863926_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/23/2863923_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2865594": {
+   "id": "2865594",
+   "name": "이화옥 스테이크",
+   "address": "경기도 화성시 동탄구 노작로 226-7 (석우동)",
+   "lat": 37.2072591896,
+   "lon": 127.0776615846,
+   "modified": "20261216175849",
+   "hours": "- 11:00~21:30- 준비시간 15:30~17:00- 마지막 주문 20:40",
+   "closed": "연중무휴",
+   "main": "황제스테이크",
+   "menu": "궁중갈릭스테이크 / 채끝스테이크 / 함박 스테이크 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2865579_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/80/2865580_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/2865581_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/82/2865582_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/78/2865578_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2865563": {
+   "id": "2865563",
+   "name": "전설의갈비와불쭈꾸미",
+   "address": "경기도 화성시 만세구 향남읍 3.1만세로 1021",
+   "lat": 37.1275067431,
+   "lon": 126.9021218452,
+   "modified": "20261216175605",
+   "hours": "- 11:00~21:30- 준비시간(평일) 14:30~16:30- 마지막주문 20:50",
+   "closed": "",
+   "main": "생꼬들살",
+   "menu": "굴림갈비 / 진갈비살 / 생 껍데기 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/50/2865550_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/52/2865552_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/53/2865553_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/54/2865554_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/51/2865551_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2865544": {
+   "id": "2865544",
+   "name": "정원쭈꾸미",
+   "address": "경기도 화성시 효행구 봉담읍 최루백로 253-7",
+   "lat": 37.2027203741,
+   "lon": 126.9654302835,
+   "modified": "20261216175132",
+   "hours": "11:00~15:00",
+   "closed": "매주 일요일",
+   "main": "불주꾸미",
+   "menu": "왕새우튀김 / 계란찜 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/42/2865542_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/41/2865541_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/39/2865539_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/40/2865540_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/43/2865543_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2866088": {
+   "id": "2866088",
+   "name": "동탄 장수촌",
+   "address": "경기도 화성시 동탄구 동탄기흥로257번나길 34-11 (방교동)",
+   "lat": 37.1802176009,
+   "lon": 127.0888298023,
+   "modified": "20261216174852",
+   "hours": "11:00~21:00 (준비시간 14:30~16:30)",
+   "closed": "연중무휴",
+   "main": "한방누룽지백숙",
+   "menu": "능이누룽지백숙 / 매운 닭볶음탕 / 쟁반국수 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/78/2866078_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/2866081_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/82/2866082_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2866079_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/80/2866080_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2866230": {
+   "id": "2866230",
+   "name": "이가원",
+   "address": "경기도 화성시 만세구 향남읍 장안로 970",
+   "lat": 37.0980233848,
+   "lon": 126.9021519104,
+   "modified": "20261216174641",
+   "hours": "11:00~21:00",
+   "closed": "연중무휴",
+   "main": "삼선간짜장",
+   "menu": "소갈비짬뽕 / 찹쌀탕수육 / 팔보채 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/20/2866220_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/23/2866223_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/22/2866222_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/24/2866224_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/21/2866221_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2866135": {
+   "id": "2866135",
+   "name": "대한민국대표국수",
+   "address": "경기도 화성시 병점구 영통로 1 (반월동)",
+   "lat": 37.2314010743,
+   "lon": 127.0652766608,
+   "modified": "20261216174349",
+   "hours": "- 10:40~20:40- 평일 준비시간 15:20~17:00- 마지막 주문 20:10",
+   "closed": "매주 월요일",
+   "main": "잔치국수",
+   "menu": "비빔국수 / 열무국수 / 김치손수제비 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/24/2866124_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/2866125_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/2866127_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/2866128_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/26/2866126_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2865913": {
+   "id": "2865913",
+   "name": "비피터",
+   "address": "경기도 화성시 동탄대로14길 6-48 (오산동)",
+   "lat": 37.183907886,
+   "lon": 127.1055097114,
+   "modified": "20261216173325",
+   "hours": "- 10:30~21:30- 준비시간 15:00~17:000- 점심 마지막 주문 14:30 / 저녁 마지막 주문 20:30",
+   "closed": "매주 화요일",
+   "main": "감베리로제",
+   "menu": "스피니치꼬또 / 뇨끼 / 마르게리따 디 부팔라 / 보타르가 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/98/2865898_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2865900_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2865901_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/02/2865902_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/2865899_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2865676": {
+   "id": "2865676",
+   "name": "호무라텐동",
+   "address": "경기도 화성시 동탄구 동탄공원로3길 23 (반송동)",
+   "lat": 37.2083953194,
+   "lon": 127.0612232994,
+   "modified": "20261216172935",
+   "hours": "[평일] \n- 11:00~21:00 \n- 준비 시간 15:30~17:00 \n- 마지막 주문 20:30)\n\n[주말] \n- 11:30~16:30 \n- 마지막 주문 16:00",
+   "closed": "매주 월요일",
+   "main": "코노미 텐동",
+   "menu": "호무라 텐동, 에비 텐동, 타라코 텐동, 스테미너 텐동",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/55/2865655_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/52/2865652_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/56/2865656_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/53/2865653_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/54/2865654_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2841346": {
+   "id": "2841346",
+   "name": "경희궁",
+   "address": "경기도 부천시 오정구 신흥로 357 (내동)",
+   "lat": 37.5154844752,
+   "lon": 126.7749014793,
+   "modified": "20261216171304",
+   "hours": "- 10:00~22:00- 마지막 주문 21:30",
+   "closed": "설·추석 당일",
+   "main": "왕갈비탕",
+   "menu": "돼지왕갈비 / 설렁탕 / 통도가니탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/06/4271206_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/04/4271204_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/4271203_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/05/4271205_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/02/4271202_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2029064": {
+   "id": "2029064",
+   "name": "북카페 눈",
+   "address": "경기도 파주시 회동길 125-11",
+   "lat": 37.707485586,
+   "lon": 126.6871348069,
+   "modified": "20261216144637",
+   "hours": "[평일]- 08:30~18:00- 마지막 주문 17:30[주말]- 11:00~18:00- 마지막 주문 17:30",
+   "closed": "연중무휴",
+   "main": "우유빙수",
+   "menu": "콩가루빙수 / 아메리칸 쿠키 / 바통 휘낭시에 / 아메리카노 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/1963665_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/64/1963664_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/69/1963669_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/68/1963668_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/66/1963666_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/71/1963671_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2604860": {
+   "id": "2604860",
+   "name": "아리랑 개성손만두",
+   "address": "경기도 부천시 원미구 부흥로315번길 41 (중동)",
+   "lat": 37.4962687756,
+   "lon": 126.7770191644,
+   "modified": "20261216112341",
+   "hours": "- 10:00~22:00- 준비시간(평일) 15:30~17:00- 마지막 주문 21:00",
+   "closed": "연중무휴",
+   "main": "개성손만두 전골&소고기샤브",
+   "menu": "개성손만두 전골 / 떡만두국 / 개성 찐만두 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/66/2604866_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/62/2604862_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/63/2604863_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2604865_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/69/2604869_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/68/2604868_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/64/2604864_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/67/2604867_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/61/2604861_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
   }
  }
 }
