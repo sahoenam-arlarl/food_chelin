@@ -1,0 +1,76 @@
+{
+ "region": "경기",
+ "date": "2026.12.25",
+ "keyword": "칼국수",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "경기 점심은",
+  "칼국수"
+ ],
+ "shops": [
+  {
+   "id": "2782818",
+   "name": "복많네해물칼국수",
+   "area": "파주시 문발동",
+   "point": "해물전골 먹고\n칼국수까지",
+   "address": "경기 파주시 지목로 108",
+   "hours": "11:00~22:00 (마지막 주문 20:40)",
+   "lat": 37.7280166897,
+   "lon": 126.7027882468,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2863931",
+   "name": "대부도손칼국수",
+   "area": "안산시 대부도",
+   "point": "대부도에서 먹는\n바지락칼국수",
+   "address": "경기 안산시 단원구 대선로 81",
+   "hours": "10:00~19:40 (수요일 휴무)",
+   "lat": 37.2645447887,
+   "lon": 126.5696416623,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2853309",
+   "name": "밀밭식당",
+   "area": "파주시 문산읍",
+   "point": "칼국수와 만두를\n한 그릇에",
+   "address": "경기 파주시 문산읍 문향로 84",
+   "hours": "09:30~20:30",
+   "lat": 37.8588877273,
+   "lon": 126.786455767,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ],
+ "sources": [
+  "한국관광공사",
+  "지도: OpenStreetMap"
+ ]
+}
