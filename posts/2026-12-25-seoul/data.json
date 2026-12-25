@@ -1,0 +1,80 @@
+{
+ "region": "서울",
+ "date": "2026.12.25",
+ "keyword": "한우구이",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "크리스마스엔",
+  "한우구이"
+ ],
+ "cover": {
+  "file": "food-1.jpg",
+  "credit": "한국관광공사"
+ },
+ "shops": [
+  {
+   "id": "2867294",
+   "name": "명인등심 압구정 본점",
+   "area": "강남구 신사동",
+   "point": "숯불에 굽는\n한우 특등심",
+   "address": "서울 강남구 도산대로 211",
+   "hours": "11:30~22:00\n평일 14:30~17:00 준비시간",
+   "lat": 37.5205840069,
+   "lon": 127.0296927647,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2847772",
+   "name": "모연 마포본점",
+   "area": "마포구 용강동",
+   "point": "두툼하게 굽는\n한우 등심",
+   "address": "서울 마포구 토정로 318",
+   "hours": "평일 11:30~21:50\n토요일 11:30~21:30\n15:00~17:00 준비시간\n일·월요일 휴무",
+   "lat": 37.5394365234,
+   "lon": 126.9437614512,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2899749",
+   "name": "성수노루",
+   "area": "성동구 성수동",
+   "point": "곱창부터 대창까지\n한우모둠",
+   "address": "서울 성동구 아차산로 110",
+   "hours": "16:00~23:00\n마지막 주문 21:30",
+   "lat": 37.5441874135,
+   "lon": 127.0561573963,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ],
+ "sources": [
+  "한국관광공사",
+  "지도: OpenStreetMap"
+ ]
+}
