@@ -1,0 +1,80 @@
+{
+ "region": "부산",
+ "date": "2026.12.26",
+ "keyword": "맑은 국물",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "주말 아침엔",
+  "맑은 국물"
+ ],
+ "cover": {
+  "file": "food-1.jpg",
+  "credit": "한국관광공사"
+ },
+ "sources": [
+  "한국관광공사",
+  "지도: OpenStreetMap"
+ ],
+ "shops": [
+  {
+   "id": "2793181",
+   "name": "속씨원한대구탕 미포본점",
+   "area": "해운대구 미포",
+   "point": "미포에서 먹는\n시원한 대구탕",
+   "address": "부산 해운대구 달맞이길62번길 28",
+   "hours": "08:00~21:00\n마지막 주문 20:30\n평일 15:00~16:00 준비시간",
+   "lat": 35.1588665343,
+   "lon": 129.1705914385,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2785277",
+   "name": "사천게장집",
+   "area": "사상구 삼락동",
+   "point": "부추 듬뿍 올린\n재첩국",
+   "address": "부산 사상구 낙동대로1518번길 27",
+   "hours": "09:00~20:30",
+   "lat": 35.1934916281,
+   "lon": 128.9855682203,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2873468",
+   "name": "제주복국",
+   "area": "영도구",
+   "point": "맑게 끓인\n영도 복국",
+   "address": "부산 영도구 절영로 481",
+   "hours": "평일 10:00~20:00\n주말 09:00~20:00\n평일 15:00~17:00 준비시간",
+   "lat": 35.0710037856,
+   "lon": 129.0688617432,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ]
+}
