@@ -14,11 +14,6 @@ THEME = {"부산": ("#0B4F6C", "#F4C95D"), "경기": ("#2F5D3A", "#F6B65A"), "�
 e = lambda s: html.escape(str(s))
 br = lambda s: e(s).replace("\n", "<br>")
 
-BOWL = """<svg viewBox="0 0 600 420" class="bowl"><g fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".75">
-<path d="M210 120c-34-34 34-58 0-100M300 120c-34-34 34-58 0-100M390 120c-34-34 34-58 0-100"/></g>
-<ellipse cx="300" cy="195" rx="250" ry="48" fill="#fff"/><ellipse cx="300" cy="195" rx="218" ry="34" fill="var(--a)"/>
-<path d="M50 200c8 120 92 190 170 200h160c78-10 162-80 170-200-50 64-450 64-500 0z" fill="#fff"/></svg>"""
-
 def css(bg, ac):
     faces = "".join(f"@font-face{{font-family:P;font-weight:{w};src:url('{(HERE/'fonts'/f'Pretendard-{n}.otf').as_uri()}')}}"
                     for n, w in (("Medium", 500), ("Bold", 700), ("Black", 900)))
@@ -30,12 +25,14 @@ main{{width:1080px;height:1350px;padding:84px;display:flex;flex-direction:column
 .brand{{display:flex;align-items:center;gap:20px;font-size:38px}}.brand img{{height:124px}}
 h1{{font-size:128px;line-height:1.14;font-weight:900;letter-spacing:-4px;margin-top:28px}}
 h2{{font-size:92px;line-height:1.2;font-weight:900;letter-spacing:-3px}}
-.kw{{color:var(--a);font-size:44px;font-weight:700;margin-top:56px}}
-.bowl{{width:660px;position:absolute;right:84px;bottom:150px}}.foot{{margin-top:auto;font-size:34px}}
+.foot{{margin-top:auto;font-size:34px}}
 .name{{font-size:52px;font-weight:700;color:var(--b);margin:60px 0 24px}}.desc{{font-size:44px;line-height:1.5;margin-top:44px}}
 dl{{margin-top:auto;border-top:4px solid var(--b);padding-top:36px;display:grid;grid-template-columns:130px 1fr;gap:22px;font-size:38px;line-height:1.4}}
 dt{{font-weight:700;color:var(--b)}}ol{{list-style:none;padding:0;margin-top:28px}}li{{font-size:48px;font-weight:700;padding:22px 0;border-bottom:2px solid #ffffff44}}
-li span{{display:block;font-size:34px;font-weight:500;opacity:.8;margin-top:8px}}.shop{{padding-bottom:0}}.photo{{position:absolute;left:0;top:200px;width:1080px;height:362px;display:grid;grid-template-columns:1fr 1fr;gap:8px}}figure{{position:relative;height:362px;background:#EFE7D6;display:grid;place-items:center;font-size:40px;color:#7a705c;overflow:hidden}}
+li span{{display:block;font-size:34px;font-weight:500;opacity:.8;margin-top:8px}}.hero{{position:absolute;left:0;top:190px;width:1080px;height:720px;display:grid;place-items:center;font-size:40px;background:#00000033}}.hero img{{width:100%;height:100%;object-fit:contain}}
+.pill{{position:absolute;left:60px;top:938px;background:var(--a);color:#1d1d1b;font-size:38px;font-weight:900;padding:10px 26px;border-radius:40px}}.credit2{{position:absolute;right:60px;top:950px;font-size:24px;opacity:.8}}
+.cover h1{{position:absolute;left:56px;top:1020px;margin:0;line-height:1.02;letter-spacing:-7px;height:320px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap}}.hot{{color:var(--a)}}
+.shop{{padding-bottom:0}}.photo{{position:absolute;left:0;top:200px;width:1080px;height:362px;display:grid;grid-template-columns:1fr 1fr;gap:8px}}figure{{position:relative;height:362px;background:#EFE7D6;display:grid;place-items:center;font-size:40px;color:#7a705c;overflow:hidden}}
 .photo img{{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}}.credit{{position:absolute;right:60px;top:574px;font-size:24px;color:#6b6250}}small{{position:absolute;right:0;bottom:0;background:#000000a6;color:#fff;font-size:24px;padding:6px 14px}}
 .info{{position:absolute;left:60px;right:60px;top:650px;height:620px;display:grid;grid-template-columns:1fr 440px;gap:40px}}.info .name{{margin:0 0 22px;font-size:52px}}
 .point{{font-size:50px;font-weight:900;line-height:1.3;letter-spacing:-1px}}.addr{{font-size:32px;line-height:1.55;margin-top:32px}}
@@ -44,7 +41,11 @@ li span{{display:block;font-size:34px;font-weight:500;opacity:.8;margin-top:8px}
 
 def pages(d, base, maps):
     tag = "샘플" if d.get("sample") else d["date"]
-    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><p class=kw>{e(d.get('label', '오늘의 검색어'))} ‘{e(d['keyword'])}’</p><h1>{'<br>'.join(map(e, d['headline']))}</h1>{BOWL}<p class=foot>{e(d['region'])} 맛집 {len(d['shops'])}곳</p>"
+    c = d.get("cover") or next((s["food"] for s in d["shops"] if s.get("food")), None)
+    hero = f"<img src='{(base / c['file']).resolve().as_uri()}'>" if c else "음식 사진 자리"
+    size = min(148, int(980 / max(len(h.replace(" ", "")) + h.count(" ") * 0.3 for h in d["headline"])))
+    lines = "".join(f"<span class={'hot' if i else 'cool'}>{e(h)}</span>" for i, h in enumerate(d["headline"]))
+    yield "dark cover", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><div class=hero>{hero}</div><p class=pill>{e(d['region'])} {e(d['keyword'])} 맛집 {len(d['shops'])}곳</p><p class=credit2>{e(d.get('label', '오늘의 검색어'))} | 사진: {e(c['credit']) if c else ''}</p><h1 style='font-size:{size}px'>{lines}</h1>"
     for i, s in enumerate(d["shops"], 1):
         photo = "".join(f"<figure><img src='{(base / s[k]['file']).resolve().as_uri()}'></figure>" if s.get(k)
                         else f"<figure>{label} 사진 자리</figure>" for k, label in (("store", "가게"), ("food", "음식")))
@@ -70,7 +71,7 @@ def main(src, out):
         def shot(item):
             n, (cls, body) = item
             h, p = Path(t, f"{n}.html"), Path(t, f"{n}.png")
-            h.write_text(f"<!DOCTYPE html><html lang=ko><meta charset=utf-8><style>{style}</style><body><main class={cls}>{body}</main></body></html>", encoding="utf-8")
+            h.write_text(f"<!DOCTYPE html><html lang=ko><meta charset=utf-8><style>{style}</style><body><main class='{cls}'>{body}</main></body></html>", encoding="utf-8")
             subprocess.run(["google-chrome", "--headless=new", f"--user-data-dir={t}/profile-{n}", "--no-sandbox", "--hide-scrollbars", "--allow-file-access-from-files",
                             "--window-size=1080,1500", f"--screenshot={p}", h.as_uri()], check=True, capture_output=True, timeout=60)
             Image.open(p).convert("RGB").crop((0, 0, 1080, 1350)).save(out / f"card-{n}.jpg", quality=92)
