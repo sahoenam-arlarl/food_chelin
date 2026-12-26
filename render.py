@@ -10,7 +10,8 @@ import mapimg
 HERE = Path(__file__).resolve().parent
 HANDLE = "@food_chelin"
 BRAND = f"<span class=brand><img src='{(HERE/'brand'/'logo.png').as_uri()}'>{HANDLE}</span>"
-THEME = {"부산": ("#0B4F6C", "#F4C95D"), "경기": ("#2F5D3A", "#F6B65A"), "서울": ("#7A1F2B", "#F3C27A"), "강원": ("#2E3A6E", "#F5C26B")}
+THEME = {"부산": ("#0B4F6C", "#F4C95D"), "경기": ("#2F5D3A", "#F6B65A"), "서울": ("#7A1F2B", "#F3C27A"), "강원": ("#2E3A6E", "#F5C26B"), "제주": ("#B84A0C", "#FFE08A")}
+WHEN = {"강원": "목·금 저녁 강원 · 매일 부산·경기·서울", "제주": "토·일 아침 제주 · 매일 부산·경기·서울"}
 e = lambda s: html.escape(str(s))
 br = lambda s: e(s).replace("\n", "<br>")
 
@@ -58,7 +59,7 @@ def pages(d, base, maps):
         credit = "왼쪽 가게 · 오른쪽 음식 | 사진: " + ", ".join(dict.fromkeys(e(s[k]["credit"]) for k in ("store", "food") if s.get(k)))
         yield "light shop", f"<div class=top>{BRAND}<span>{e(d['region'])} {e(d['keyword'])} · {i}/{len(d['shops'])}</span></div><div class=photo>{photo}</div><p class=credit>{credit}</p><div class=info><div><p class=name>{e(s['name'])}</p><p class=point>{br(s['point'])}</p><p class=addr>{e(s['address'])}<br>{br(s['hours'])}</p></div><div class=map><img src='{(maps / f'{i}.jpg').as_uri()}'><small>© OpenStreetMap</small></div></div>"
     li = "".join(f"<li>{e(s['name'])}<span>{e(s['area'])}</span></li>" for s in d["shops"])
-    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><h2 style='margin-top:44px;font-size:76px'>저장해 두고<br>골라 가세요</h2><ol class={'many' if len(d['shops']) > 3 else 'few'}>{li}</ol><div class=follow><b>팔로우하고 매일 맛집 소식 받으세요</b><span>{HANDLE} · {'목·금 저녁 강원 · 매일 부산·경기·서울' if d['region'] == '강원' else '아침 부산 · 점심 경기 · 저녁 서울'}</span></div><p class=src>출처: {'<br>'.join(map(e, d['sources']))}<br>영업시간은 바뀔 수 있으니 방문 전에 확인하세요.</p>"
+    yield "dark", f"<div class=top>{BRAND}<span>{e(d['region'])} · {e(tag)}</span></div><h2 style='margin-top:44px;font-size:76px'>저장해 두고<br>골라 가세요</h2><ol class={'many' if len(d['shops']) > 3 else 'few'}>{li}</ol><div class=follow><b>팔로우하고 매일 맛집 소식 받으세요</b><span>{HANDLE} · {WHEN.get(d['region'], '아침 부산 · 점심 경기 · 저녁 서울')}</span></div><p class=src>출처: {'<br>'.join(map(e, d['sources']))}<br>영업시간은 바뀔 수 있으니 방문 전에 확인하세요.</p>"
 
 def main(src, out):
     d = json.loads(Path(src).read_text(encoding="utf-8")); out = Path(out); out.mkdir(parents=True, exist_ok=True)

@@ -6,7 +6,7 @@ from pathlib import Path
 import history
 
 KEY = urllib.parse.unquote(os.environ.get("TOUR_API_KEY", "").strip())  # 인코딩/디코딩 키 모두 허용
-REGION = {"부산": "26", "경기": "41", "서울": "11", "강원": "51"}
+REGION = {"부산": "26", "경기": "41", "서울": "11", "강원": "51", "제주": "50"}
 
 CONN = None
 ENOUGH = 30  # 지역마다 아직 안 쓴 업체가 이만큼 있으면 한 번 끊긴 것은 실패로 보지 않는다(약 10일치)
