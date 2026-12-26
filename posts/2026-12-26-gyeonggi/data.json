@@ -1,0 +1,80 @@
+{
+ "region": "경기",
+ "date": "2026.12.26",
+ "keyword": "두부",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "한파엔 뜨끈한",
+  "두부 한 상"
+ ],
+ "cover": {
+  "file": "food-2.jpg",
+  "credit": "한국관광공사"
+ },
+ "sources": [
+  "한국관광공사",
+  "지도: OpenStreetMap"
+ ],
+ "shops": [
+  {
+   "id": "2747315",
+   "name": "오복손두부",
+   "area": "광주시 남한산성",
+   "point": "채소 듬뿍 올린\n두부전골",
+   "address": "경기 광주시 남한산성면 남한산성로 745-10",
+   "hours": "평일 08:00~18:30\n주말 07:00~18:00\n주말 14:50~15:35 준비시간\n월요일 휴무",
+   "lat": 37.4775254713,
+   "lon": 127.1867252029,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2855817",
+   "name": "DMZ장단콩두부마을",
+   "area": "파주시 탄현면",
+   "point": "소고기 얹은\n두부전골",
+   "address": "경기 파주시 탄현면 평화로 902",
+   "hours": "매일 09:00~22:00",
+   "lat": 37.7861379598,
+   "lon": 126.6896433996,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2738679",
+   "name": "웅골손두부",
+   "area": "안성시 일죽면",
+   "point": "반찬까지 푸짐한\n두부정식",
+   "address": "경기 안성시 일죽면 내둔길 16",
+   "hours": "09:00~21:00\n마지막 주문 20:30\n일요일 휴무",
+   "lat": 37.0867078883,
+   "lon": 127.4667533976,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ]
+}
