@@ -53,7 +53,7 @@ def publish(folder, at, base, uid, raw):
     try:
         d = json.loads((folder / "data.json").read_text(encoding="utf-8"))
         with notify.RESULT.open("a", encoding="utf-8") as f:
-            f.write(json.dumps({"topic": f"{d['region']} {d['keyword']} {len(d['shops'])}곳", "permalink": posted.get("permalink", "")}, ensure_ascii=False) + "\n")
+            f.write(json.dumps({"topic": f"{d.get('place') or d['region']} {d['keyword']} {len(d['shops'])}곳", "permalink": posted.get("permalink", "")}, ensure_ascii=False) + "\n")
     except Exception as ex: print("알림 준비 실패:", type(ex).__name__)
     print("발행 완료:", folder, posted)
 
