@@ -10257,6 +10257,1031 @@
      "license": "Type3"
     }
    ]
+  },
+  "2789510": {
+   "id": "2789510",
+   "name": "화천어죽탕",
+   "address": "강원특별자치도 화천군 간동면 파로호로 91",
+   "lat": 38.0938937843,
+   "lon": 127.760166992,
+   "modified": "20261203155127",
+   "hours": "09:00~19:00",
+   "closed": "연중무휴※ 전화 문의 후 방문 요망",
+   "main": "잡고기 어죽탕",
+   "menu": "감자부침 / 두부구이 / 파전",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2796065_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/60/2796060_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/70/2796070_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/72/2796072_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/55/2796055_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2845738": {
+   "id": "2845738",
+   "name": "시래정",
+   "address": "강원특별자치도 양구군 황강길 16-23",
+   "lat": 38.0897770097,
+   "lon": 127.9973287858,
+   "modified": "20261130125017",
+   "hours": "10:30~16:00 (주문 마감 15:30)",
+   "closed": "매주 일요일",
+   "main": "시래정 정식",
+   "menu": "웰빙 정식 / 시래기코다리 정식 / 시래기고등어조림정식 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/16/2845716_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/12/2845712_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/14/2845714_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/13/2845713_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/15/2845715_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2855525": {
+   "id": "2855525",
+   "name": "오그란이 단팥빵",
+   "address": "강원특별자치도 영월군 영월읍 태화산로 234",
+   "lat": 37.1455420776,
+   "lon": 128.4893313833,
+   "modified": "20261120103849",
+   "hours": "10:00~19:00",
+   "closed": "매주 월요일, 화요일, 수요일, 목요일",
+   "main": "수제단팥빵",
+   "menu": "인절미크림단팥빵 / 생크림단팥빵 / 찹쌀단팥빵 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/11/2855511_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/10/2855510_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/09/2855509_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/13/2855513_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/12/2855512_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "134048": {
+   "id": "134048",
+   "name": "어랑손만두국",
+   "address": "강원특별자치도 철원군 동송읍 태봉로 1831",
+   "lat": 38.1879404953,
+   "lon": 127.2877313819,
+   "modified": "20261111163852",
+   "hours": "- 평일 09:30~15:00- 주말 09:30~19:30 (준비시간 15:00~17:00)",
+   "closed": "매주 화요일",
+   "main": "어랑만두전골",
+   "menu": "어랑손만두국 / 찐만두 / 황태버섯전골 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/77/1842777_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/78/1842778_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/76/1842776_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/75/1842775_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/1842779_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2781701": {
+   "id": "2781701",
+   "name": "오부자냄비물회",
+   "address": "강원특별자치도 동해시 일출로 151 (묵호진동)",
+   "lat": 37.5563540315,
+   "lon": 129.1210477333,
+   "modified": "20261204162712",
+   "hours": "08:00~20:00 (마지막 주문 19:30)",
+   "closed": "연중무휴",
+   "main": "스페셜냄비물회",
+   "menu": "스페셜회덮밥 / 냄비물회 / 회덮밥 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/2785903_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/05/2785905_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/04/2785904_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/07/2785907_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/08/2785908_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2837865": {
+   "id": "2837865",
+   "name": "수제비집",
+   "address": "강원특별자치도 고성군 토성면 교암길 47-1",
+   "lat": 38.2894499184,
+   "lon": 128.5464615105,
+   "modified": "20261201150641",
+   "hours": "10:00~19:00 (브레이크타임 15:00~16:00)",
+   "closed": "매주 일요일",
+   "main": "수제비",
+   "menu": "칼국수, 장칼국수, 칼제비, 파전",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/30/2837830_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/2837831_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2837834_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2837833_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2837832_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2844154": {
+   "id": "2844154",
+   "name": "햇골막국수",
+   "address": "강원특별자치도 화천군 사내면 햇골길 200",
+   "lat": 38.0628752096,
+   "lon": 127.5184160041,
+   "modified": "20261130154010",
+   "hours": "10:00 ~20:00※ 전화 문의 후 방문 요망",
+   "closed": "연중무휴",
+   "main": "막국수",
+   "menu": "편육 / 두부 / 도토리묵",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/51/2844151_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/49/2844149_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/2844148_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/47/2844147_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/50/2844150_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "1910201": {
+   "id": "1910201",
+   "name": "시래원",
+   "address": "강원특별자치도 양구군 국토정중앙면 봉화산로 457",
+   "lat": 38.0748709693,
+   "lon": 128.0236623448,
+   "modified": "20261126105302",
+   "hours": "- 화요일~목요일 11:00~16:00- 금요일~일요일 11:00~20:00※ 재료 소진 시 조기마감",
+   "closed": "매주 월요일",
+   "main": "시래기 정식",
+   "menu": "들기름 두부구이 / 시래기 소불고기정식 / 한돈떡갈비 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/89/4172189_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/90/4172190_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/88/4172188_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2923158": {
+   "id": "2923158",
+   "name": "카페 하추리",
+   "address": "강원특별자치도 인제군 인제읍 하추로 187",
+   "lat": 38.0197,
+   "lon": 128.282,
+   "modified": "20261124171000",
+   "hours": "10:00~18:00 (마지막 주문 17:30)",
+   "closed": "연중무휴",
+   "main": "하추커피",
+   "menu": "하추크림라떼 / 아메리카노 / 돌체라떼 / 하추차 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/38/2923138_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/41/2923141_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/39/2923139_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/40/2923140_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/37/2923137_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2929650": {
+   "id": "2929650",
+   "name": "노랑공장",
+   "address": "강원특별자치도 횡성군 태기로 488",
+   "lat": 37.5130756037,
+   "lon": 128.0269933334,
+   "modified": "20261124171000",
+   "hours": "10:00~20:00",
+   "closed": "연중무휴",
+   "main": "노랑피자",
+   "menu": "해물 짬뽕 파이스 / 횡성 한우 함박스테이스 / 노랑공장 브런치 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/2929603_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/05/2929605_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/04/2929604_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/07/2929607_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/06/2929606_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "134051": {
+   "id": "134051",
+   "name": "운정가든",
+   "address": "강원특별자치도 철원군 동송읍 이평로 76",
+   "lat": 38.2092115387,
+   "lon": 127.2151351005,
+   "modified": "20261111112945",
+   "hours": "07:00~22:00 (마지막 주문 21:00)",
+   "closed": "연중무휴",
+   "main": "한우 모둠세트",
+   "menu": "한우 암소 생듬심 / 한우 이동갈비 / 한우 모둠전골 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/1952734_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/1952736_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/1952735_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/1952733_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/1952732_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "3442721": {
+   "id": "3442721",
+   "name": "장릉황제손짜장",
+   "address": "강원특별자치도 영월군 영월읍 단종로 187",
+   "lat": 37.1948782821,
+   "lon": 128.4553361114,
+   "modified": "20261111084803",
+   "hours": "",
+   "closed": "매주 수요일 정기휴무",
+   "main": "손짜장",
+   "menu": "",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/3442800_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/3442799_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/98/3442798_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/3442797_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/96/3442796_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/3442795_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/3442794_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/3442793_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/92/3442792_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/91/3442791_image2_1.jpg",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/76/3442776_image2_1.jpg",
+     "license": "Type1"
+    }
+   ]
+  },
+  "2892445": {
+   "id": "2892445",
+   "name": "광천막국수 본점",
+   "address": "강원특별자치도 태백시 수아밭길 108 (화전동)",
+   "lat": 37.1803438943,
+   "lon": 128.9725739077,
+   "modified": "20261105092551",
+   "hours": "11:00~16:00 (마지막 주문 15:30)",
+   "closed": "매주 수요일",
+   "main": "광천 막국수",
+   "menu": "감자부침 / 메밀전병 / 꿩만두찜 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2892433_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/2892435_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/2892436_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/37/2892437_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2892434_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2929559": {
+   "id": "2929559",
+   "name": "어향",
+   "address": "강원특별자치도 동해시 중앙시장길 24",
+   "lat": 37.5517529612,
+   "lon": 129.1078073559,
+   "modified": "20261204145123",
+   "hours": "10:00~22:00 (15:00~17:00 브레이크타임)",
+   "closed": "매주 화요일",
+   "main": "고등어구이+나베",
+   "menu": "생선구이모둠세트,열기구이.갈치구이,메로구이,새우튀김,새우장,생선조림",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/45/2929545_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/2929548_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/46/2929546_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/44/2929544_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/47/2929547_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839422": {
+   "id": "2839422",
+   "name": "동루골막국수",
+   "address": "강원특별자치도 고성군 성대로 188",
+   "lat": 38.2545667987,
+   "lon": 128.5093348481,
+   "modified": "20261201145444",
+   "hours": "10:00~17:00 (라스트오더 16:50)",
+   "closed": "매주 화요일",
+   "main": "막국수",
+   "menu": "수육, 백숙, 육개장, 닭볶음탕",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/19/2839419_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/16/2839416_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/20/2839420_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/18/2839418_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/17/2839417_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839731": {
+   "id": "2839731",
+   "name": "뚜레한우 홍천본점",
+   "address": "강원특별자치도 홍천군 두촌면 한계길 110",
+   "lat": 37.8065792309,
+   "lon": 127.9921915016,
+   "modified": "20261201103422",
+   "hours": "[식당]- 06:30~21:30- 마지막 주문 20:50[정육점]- 08:30~20:30",
+   "closed": "연중무휴",
+   "main": "육회비빔밥",
+   "menu": "한우등심 / 한우선지국 / 한우곰탕 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/26/2839726_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/2839727_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/29/2839729_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/2839725_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/2839728_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2774488": {
+   "id": "2774488",
+   "name": "회동집",
+   "address": "강원특별자치도 정선군 정선읍 5일장길 37-10",
+   "lat": 37.380954864,
+   "lon": 128.6646559074,
+   "modified": "20261130155222",
+   "hours": "- 09:00~18:00- 마지막 주문 17:10",
+   "closed": "매주 수요일 (단, 수요일이 장날인 경우 목요일 휴무)",
+   "main": "곤드레밥",
+   "menu": "모둠전 / 콧등치기국수 / 올챙이국수 / 만둣국 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/2776893_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/89/2776889_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/85/2776885_image2_1.jpeg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/91/2776891_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2844119": {
+   "id": "2844119",
+   "name": "광덕 별아래",
+   "address": "강원특별자치도 화천군 천문대길 8",
+   "lat": 38.1029093665,
+   "lon": 127.443127016,
+   "modified": "20261127170026",
+   "hours": "- 수요일 12:00~18:00- 금요일~토요일 14:00~21:00- 일요일 11:00~19:00※ 방문 전 영업 확인 전화 필수",
+   "closed": "매주 월요일, 화요일, 목요일",
+   "main": "달고나 케이크, 눈꽃 인절미 팥빙수",
+   "menu": "브루잉 발효커피, 에스프레소, 수제청 차, 에이드, 나무꾼 케이크",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/15/2844115_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/14/2844114_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/18/2844118_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/17/2844117_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/16/2844116_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2857117": {
+   "id": "2857117",
+   "name": "배꼽제빵소",
+   "address": "강원특별자치도 양구군 양구읍 박수근로365번길 20-2",
+   "lat": 38.1052934031,
+   "lon": 127.9810433401,
+   "modified": "20261119092231",
+   "hours": "09:30~22:00",
+   "closed": "연중무휴",
+   "main": "아메리카노",
+   "menu": "카페라떼 / 유자티 / 캐모마일 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/03/2857103_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/01/2857101_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/99/2857099_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/00/2857100_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/02/2857102_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "627593": {
+   "id": "627593",
+   "name": "백담폭포송어횟집",
+   "address": "강원특별자치도 인제군 북면 만해로 224-9",
+   "lat": 38.1919403345,
+   "lon": 128.3271267947,
+   "modified": "20261118112747",
+   "hours": "11:00~21:00 (마지막 주문 19:20)※ 19:00 이후 방문 시 전화문의 필수",
+   "closed": "매주 화요일",
+   "main": "송어회",
+   "menu": "송어매운탕 / 송어살튀김 / 송어초밥 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/591328_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/17/591317_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/591327_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/591325_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/23/591323_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/591948_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2875728": {
+   "id": "2875728",
+   "name": "서원산장",
+   "address": "강원특별자치도 횡성군 서원면 서원서로 10",
+   "lat": 37.4798471027,
+   "lon": 127.836164136,
+   "modified": "20261111084802",
+   "hours": "10:00~19:00※ 재료 소진 시 조기 마감하므로 전화 문의 후 방문 요망",
+   "closed": "연중무휴",
+   "main": "두부전골",
+   "menu": "돼지 짜글이",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/21/2875721_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/19/2875719_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/17/2875717_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/18/2875718_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/20/2875720_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2914140": {
+   "id": "2914140",
+   "name": "영월동강한우",
+   "address": "강원특별자치도 영월군 하송안길 65",
+   "lat": 37.18207683,
+   "lon": 128.466374732,
+   "modified": "20261111084802",
+   "hours": "10:30~21:00",
+   "closed": "연중무휴",
+   "main": "꽃등심",
+   "menu": "살치살 / 부채살 / 안심 / 불고기백반 / 차돌된장찌개 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2914132_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/2914131_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/2914135_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/44/3461744_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/43/3461743_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/40/3461740_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/41/3461741_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/47/3461747_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/46/3461746_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/42/3461742_image2_1.JPG",
+     "license": "Type1"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2914133_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2892457": {
+   "id": "2892457",
+   "name": "신가네식당",
+   "address": "강원특별자치도 태백시 상장3길 26 (황지동)",
+   "lat": 37.1539686545,
+   "lon": 128.990659318,
+   "modified": "20261105085633",
+   "hours": "[평일]- 10:00~14:30[주말]- 10:00~21:00- 준비시간 14:30~17:00",
+   "closed": "매주 수요일",
+   "main": "신가네쌈밥",
+   "menu": "생선구이 / 된장찌개",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/50/2892450_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/49/2892449_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/46/2892446_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/2892448_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/47/2892447_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2855566": {
+   "id": "2855566",
+   "name": "철원 솔향기",
+   "address": "강원특별자치도 철원군 동송읍 금학로 31-10",
+   "lat": 38.1929459368,
+   "lon": 127.2266807234,
+   "modified": "20261012105537",
+   "hours": "[평일]- 10:30~20:00- 준비시간 14:30~16:30- 마지막 주문 19:00[주말]- 10:30~20:00- 준비시간 15:00~16:30- 마지막 주문 19:00",
+   "closed": "매주 월요일",
+   "main": "복터진만두전골",
+   "menu": "솔향기오색냉채 / 육회 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/55/2855555_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/56/2855556_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/57/2855557_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/58/2855558_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/59/2855559_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2841440": {
+   "id": "2841440",
+   "name": "3대가 함께하는 전통 오미냉면",
+   "address": "강원특별자치도 고성군 아야진해변길 73 오미냉면",
+   "lat": 38.2718766976,
+   "lon": 128.5552742692,
+   "modified": "20261201143358",
+   "hours": "10:30~19:00",
+   "closed": "연중무휴",
+   "main": "명태회냉면",
+   "menu": "수육, 육개장(동절기), 갈비탕(동절기)",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2841433_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2841432_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/2841435_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2841434_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/2841436_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
   }
  }
 }
