@@ -12,10 +12,11 @@ REGION = {"부산": "26", "경기": "41", "서울": "11", "강원": "51", "제�
 city = lambda address: (address.split() + ["", ""])[1]
 
 CONN = None
+PLENTY = 150  # 안 쓴 업체가 이만큼 있는 지역은 더 받지 않는다(관광공사 요청 한도 절약)
 ENOUGH = 30  # 지역마다 아직 안 쓴 업체가 이만큼 있으면 한 번 끊긴 것은 실패로 보지 않는다(약 10일치)
 
 class Unreachable(Exception):
-    """관광공사 서버가 응답하지 않음. 다음 실행에서 이어 받으면 된다."""
+    """관광공사 서버가 응답하지 않거나 요청 한도를 넘음. 다음 실행에서 이어 받으면 된다."""
 
 def call(op, **params):
     """연결을 자주 새로 열면 서버가 막아서, 연결 하나를 계속 쓰고 요청 사이를 띄운다."""
@@ -37,6 +38,7 @@ def call(op, **params):
         time.sleep(4)
     else:
         raise Unreachable(f"{op}: 연결하지 못했습니다")
+    if r.status == 429: raise Unreachable(f"{op}: 요청 한도 초과")
     if r.status != 200: sys.exit(f"{op}: HTTP {r.status} {text[:300].replace(KEY, '***')}")
     time.sleep(1)
     try:
@@ -87,11 +89,13 @@ def main():
     if not KEY: sys.exit("TOUR_API_KEY 시크릿이 비어 있습니다.")
     count = lambda n: len(json.loads(p.read_text(encoding="utf-8"))["shops"]) if (p := Path("pool") / f"{n}.json").exists() else 0
     try:
-        for name in sorted(REGION, key=count): fill(name, REGION[name])  # 적게 모인 지역부터
+        for name in sorted(REGION, key=count):  # 적게 모인 지역부터
+            if unused(name) < PLENTY: fill(name, REGION[name])
+            else: print(f"{name}: 업체가 충분해 건너뜁니다", flush=True)
     except Unreachable as ex:
         left = {n: unused(n) for n in REGION}
         print(f"{ex}. 남은 업체: {left}", flush=True)
-        if min(left.values()) < ENOUGH: sys.exit("남은 업체가 부족한데 관광공사 서버에 연결하지 못했습니다")
+        if min(left.values()) < ENOUGH: sys.exit("남은 업체가 부족한데 관광공사에서 새로 받지 못했습니다")
 
 if __name__ == "__main__":
     main()
