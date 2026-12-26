@@ -10637,6 +10637,996 @@
      "license": "Type3"
     }
    ]
+  },
+  "2798036": {
+   "id": "2798036",
+   "name": "숙성도 제주본점",
+   "address": "제주특별자치도 제주시 제원길 30 (연동)",
+   "lat": 33.4872859861,
+   "lon": 126.4888840699,
+   "modified": "20261204092120",
+   "hours": "11:30~22:00 (마지막 주문 21:10)",
+   "closed": "연중무휴",
+   "main": "교차숙성 흑돼지",
+   "menu": "숙성 통항정살 / 갈치속젓 볶음밥 / 동치미 열무냉면 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2800134_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/2800136_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/2800131_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/2800127_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/38/2800138_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2829949": {
+   "id": "2829949",
+   "name": "연돈",
+   "address": "제주특별자치도 서귀포시 색달로 10 (색달동)",
+   "lat": 33.2588633719,
+   "lon": 126.4061156371,
+   "modified": "20261203172650",
+   "hours": "12:00~21:00라스트오더 19:15",
+   "closed": "연중무휴",
+   "main": "등심까스",
+   "menu": "등심까스 / 안심까스 / 치즈까스 / 카레라이스 외",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/43/2829943_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/44/2829944_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/45/2829945_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/47/2829947_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/2829948_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/46/2829946_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2830500": {
+   "id": "2830500",
+   "name": "그럼외도",
+   "address": "제주특별자치도 제주시 월대3길 16",
+   "lat": 33.4942150158,
+   "lon": 126.4340272611,
+   "modified": "20261203172245",
+   "hours": "10:00~18:00",
+   "closed": "매주 화요일",
+   "main": "탐라주악",
+   "menu": "기름떡 / 밀크티 / 돌맹이 라떼 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/92/2830492_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/2830493_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/2830494_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/91/2830491_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/96/2830496_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/2830497_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/98/2830498_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/2830495_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2830204": {
+   "id": "2830204",
+   "name": "무로이",
+   "address": "제주특별자치도 서귀포시 동광본동로 21",
+   "lat": 33.3077712834,
+   "lon": 126.3367905165,
+   "modified": "20261203172006",
+   "hours": "09:30~18:00 (마지막 주문 17:30)",
+   "closed": "연중무휴",
+   "main": "크림라떼",
+   "menu": "크림블루 / 항아리 티라미수 / 무로이 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/2830195_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/2830193_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/2830197_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/2830194_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/96/2830196_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2830340": {
+   "id": "2830340",
+   "name": "우유부단",
+   "address": "제주특별자치도 제주시 금악동길 38",
+   "lat": 33.3476220657,
+   "lon": 126.3280626556,
+   "modified": "20261203171517",
+   "hours": "10:00~18:00",
+   "closed": "연중무휴",
+   "main": "우유부단 아이스크림",
+   "menu": "유기농 아쌈 밀크티 / 아이스크림 라떼 / 제주 감귤 당근 주스 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/2830328_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/2830331_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2830332_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2830334_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/30/2830330_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/29/2830329_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2830333_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2830485": {
+   "id": "2830485",
+   "name": "권가칼국수",
+   "address": "제주특별자치도 제주시 화삼북로 38",
+   "lat": 33.517078531,
+   "lon": 126.5769189981,
+   "modified": "20261203170330",
+   "hours": "11:00~21:30- 준비시간 15:00~17:00- 마지막 주문 20:30",
+   "closed": "매주 일요일",
+   "main": "닭칼국수",
+   "menu": "조개칼국수 / 닭곰탕 / 해물파전 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/77/2830477_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/80/2830480_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/83/2830483_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/82/2830482_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2830479_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/78/2830478_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/2830481_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2831941": {
+   "id": "2831941",
+   "name": "삼미흑돼지 중문점",
+   "address": "제주특별자치도 서귀포시 색달중앙로 33",
+   "lat": 33.2585198884,
+   "lon": 126.413445612,
+   "modified": "20261203165540",
+   "hours": "06:00~익일 03:00",
+   "closed": "연중무휴",
+   "main": "삼미숙성 흑돼지정식",
+   "menu": "흑돼지 돈마호크 / 흑돼지 생갈비 / 게우볶음밥 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/2831928_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2831932_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/31/2831931_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/29/2831929_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/30/2831930_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/2831927_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2831933_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2831961": {
+   "id": "2831961",
+   "name": "천짓골식당",
+   "address": "제주특별자치도 서귀포시 중앙로41번길 4 천짓골식당",
+   "lat": 33.2482401007,
+   "lon": 126.5613043451,
+   "modified": "20261203165036",
+   "hours": "17:10~21:30",
+   "closed": "매주 일요일",
+   "main": "돔베고기 흑돼지 오겹",
+   "menu": "돔베고기 백돼지 오겹 / 흑돼지 절반 / 백돼지 절반 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/50/2831950_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/48/2831948_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/49/2831949_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/51/2831951_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/52/2831952_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/53/2831953_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2831590": {
+   "id": "2831590",
+   "name": "고집돌우럭 중문점",
+   "address": "제주특별자치도 서귀포시 일주서로 879 (색달동)",
+   "lat": 33.2579833798,
+   "lon": 126.4167073666,
+   "modified": "20261203163926",
+   "hours": "10:00~21:30- 준비 시간 15:00~17:00- 마지막 주문 14:50, 20:20",
+   "closed": "연중무휴",
+   "main": "런치코스",
+   "menu": "디너코스",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/42/2832742_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/39/2832739_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/38/2832738_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/43/2832743_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/40/2832740_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2833308": {
+   "id": "2833308",
+   "name": "성산 타쿠마스시",
+   "address": "제주특별자치도 서귀포시 성산읍 섭지코지로 15",
+   "lat": 33.4390437371,
+   "lon": 126.9184922168,
+   "modified": "20261203163534",
+   "hours": "- 11:00~22:00- 준비 시간 15:30~17:00- 마지막 주문 21:15",
+   "closed": "연중무휴",
+   "main": "타쿠마스시",
+   "menu": "제주 고등어초밥 / 일출봉슈토아에 / 된장크림에 빠진 흑돼지 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/96/2833296_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/2833295_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/2833297_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/2833293_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/2833294_image2_1.png",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2833201": {
+   "id": "2833201",
+   "name": "성산 부뚜막식당",
+   "address": "제주특별자치도 서귀포시 성산읍 고성오조로 11",
+   "lat": 33.4450984983,
+   "lon": 126.9135407085,
+   "modified": "20261203162713",
+   "hours": "08:00~20:00※ 아침 방문의 경우 전화문의 요망",
+   "closed": "연중무휴",
+   "main": "갈치조림",
+   "menu": "성게미역국 / 옥돔구이 / 전복물회 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/95/2833195_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/93/2833193_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/97/2833197_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/94/2833194_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/96/2833196_image2_1.png",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2833269": {
+   "id": "2833269",
+   "name": "유동커피",
+   "address": "제주특별자치도 서귀포시 태평로 406-1 (서귀동)",
+   "lat": 33.2445422252,
+   "lon": 126.5637920661,
+   "modified": "20261203162336",
+   "hours": "08:00~18:00",
+   "closed": "연중무휴",
+   "main": "송산동커피",
+   "menu": "아메리카노 / 카페모카초코 / 콜드브루 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/63/2833263_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/66/2833266_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2833265_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/64/2833264_image2_1.png",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/67/2833267_image2_1.png",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2678810": {
+   "id": "2678810",
+   "name": "늘봄흑돼지",
+   "address": "제주특별자치도 제주시 한라대학로 12",
+   "lat": 33.4794867961,
+   "lon": 126.4728350957,
+   "modified": "20261203161430",
+   "hours": "11:00-23:30",
+   "closed": "연중무휴",
+   "main": "한우",
+   "menu": "한우 / 삼겹살",
+   "photos": [
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/69/2675169_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "687928": {
+   "id": "687928",
+   "name": "도남오거리식당(외도점)",
+   "address": "제주특별자치도 제주시 우정로7길 26-3",
+   "lat": 33.4886823256,
+   "lon": 126.4339329513,
+   "modified": "20261203160423",
+   "hours": "10:00 ~ 23:00",
+   "closed": "수요일",
+   "main": "황소모듬",
+   "menu": "황소모듬 / 돼지모듬 / 돼지갈비 외",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/1186681_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/92/1186692_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/76/1186676_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "4184822": {
+   "id": "4184822",
+   "name": "제로포인트트레일",
+   "address": "제주특별자치도 제주시 산지로 25 (건입동)",
+   "lat": 33.5147387165,
+   "lon": 126.529207555,
+   "modified": "20261203144434",
+   "hours": "10:30~18:00※ 자세한 사항은 홈페이지 참조",
+   "closed": "매주 토요일~일요일※ 자세한 사항은 홈페이지 참조",
+   "main": "드립 커피",
+   "menu": "카페오레 / 콜드브루 / 제주한라봉 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/30/4184830_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/28/4184828_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/4184825_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/4184827_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/26/4184826_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/29/4184829_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2678822": {
+   "id": "2678822",
+   "name": "비원",
+   "address": "제주특별자치도 제주시 수목원길 3-1",
+   "lat": 33.4701019905,
+   "lon": 126.486122962,
+   "modified": "20261203143613",
+   "hours": "11:00-21:30",
+   "closed": "명절연휴",
+   "main": "삼계탕",
+   "menu": "삼계탕 / 갈비탕",
+   "photos": [
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/77/2675177_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2847747": {
+   "id": "2847747",
+   "name": "산방식당 제주점",
+   "address": "제주특별자치도 제주시 구남로8길 10-5",
+   "lat": 33.4901921166,
+   "lon": 126.5360095299,
+   "modified": "20261203142631",
+   "hours": "11:00~18:00",
+   "closed": "화요일",
+   "main": "밀냉면",
+   "menu": "비빔밀냉면, 수육, 고기국수 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/2847735_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2847734_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2847732_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2847733_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "3301613": {
+   "id": "3301613",
+   "name": "작제도",
+   "address": "제주특별자치도 제주시 연북로 840 (화북이동)",
+   "lat": 33.5011927337,
+   "lon": 126.5641691462,
+   "modified": "20261202145225",
+   "hours": "- 평일 16:00~21:50 (마지막 주문 20:30)- 주말 15:00~21:50 (마지막 주문 20:30)",
+   "closed": "매달 둘째 화요일",
+   "main": "흑돼지 장작구이",
+   "menu": "크림 항정살 / 숯불 막창 순대 / 백돼지 장작구이 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/83/3301483_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/88/3301488_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/86/3301486_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/87/3301487_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/85/3301485_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/82/3301482_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/84/3301484_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2847829": {
+   "id": "2847829",
+   "name": "호랑호랑 성산카페",
+   "address": "제주특별자치도 서귀포시 일출로 86",
+   "lat": 33.4500280267,
+   "lon": 126.9215413134,
+   "modified": "20261201180821",
+   "hours": "08:00~22:00",
+   "closed": "연중무휴",
+   "main": "소금빵샌드위치",
+   "menu": "나까오비까 에그타르트 / 소금빵 / 망고눈꽃빙수 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/18/2847818_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/19/2847819_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/22/2847822_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/21/2847821_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/20/2847820_image2_1.JPG",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839771": {
+   "id": "2839771",
+   "name": "롱로드",
+   "address": "제주특별자치도 제주시 한림읍 귀덕3길 44",
+   "lat": 33.4415807525,
+   "lon": 126.2792089897,
+   "modified": "20261201165313",
+   "hours": "- 평일 11:00~16:00- 주말 11:00~20:00",
+   "closed": "매주 수요일",
+   "main": "비프 수제 함박스테이크",
+   "menu": "아보카도 함박스테이크 / 타코라이스 / 치킨 가라아게 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/64/2839764_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/65/2839765_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/61/2839761_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/63/2839763_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/62/2839762_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839916": {
+   "id": "2839916",
+   "name": "한데모아 정실점",
+   "address": "제주특별자치도 제주시 아연로 182 (오라이동)",
+   "lat": 33.4700178787,
+   "lon": 126.5092017555,
+   "modified": "20261201165242",
+   "hours": "09:00~21:00 (마지막 주문 20:30)",
+   "closed": "매주 월요일",
+   "main": "접짝뼈국",
+   "menu": "직접 만든 돈까스 / 김치나베 / 흑돼지 뚝배기비빔밥 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/13/2839913_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/11/2839911_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/14/2839914_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/12/2839912_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/15/2839915_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839794": {
+   "id": "2839794",
+   "name": "임성반점",
+   "address": "제주특별자치도 제주시 용화로 57-1 (용담이동)",
+   "lat": 33.5094871001,
+   "lon": 126.5097531039,
+   "modified": "20261201164725",
+   "hours": "- 11:00~20:30- 준비시간 16:00~17:00- 마지막 주문 15:20, 19:50",
+   "closed": "매주 일요일",
+   "main": "고추짬뽕",
+   "menu": "난자완스 / 팔보채 / 간짜장 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/89/2839789_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/92/2839792_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/88/2839788_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/90/2839790_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/91/2839791_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839938": {
+   "id": "2839938",
+   "name": "한라향",
+   "address": "제주특별자치도 제주시 도남로 104 (도남동, 백록아파트)",
+   "lat": 33.4911598483,
+   "lon": 126.5279446717,
+   "modified": "20261201164244",
+   "hours": "08:00~15:00 (마지막 주문 14:00)",
+   "closed": "매월 셋째주 토요일",
+   "main": "각재기국",
+   "menu": "멜국 / 멜조림 / 고등어 구이 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/27/2839927_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/23/2839923_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/24/2839924_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/25/2839925_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/26/2839926_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839742": {
+   "id": "2839742",
+   "name": "성산흑돼지두루치기 성산일출봉점",
+   "address": "제주특별자치도 서귀포시 성산읍 한도로 255",
+   "lat": 33.4661826772,
+   "lon": 126.934810267,
+   "modified": "20261201162906",
+   "hours": "11:00~21:00 (준비시간 15:30~17:00)",
+   "closed": "매월 첫째, 셋째 화요일",
+   "main": "제주 흑돼지삼합두루치기",
+   "menu": "자연산 몸국 / 1인 정식 / 제주 흑돼지두루치기 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/33/2839733_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/32/2839732_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/34/2839734_image2_1.JPG",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/35/2839735_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/36/2839736_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
+  },
+  "2839783": {
+   "id": "2839783",
+   "name": "서서방숯불닭갈비 제주본점",
+   "address": "제주특별자치도 제주시 신광로 61",
+   "lat": 33.4866167974,
+   "lon": 126.4901027711,
+   "modified": "20261201162743",
+   "hours": "17:00~07:00 (마지막 주문 06:00)",
+   "closed": "매월 둘째주 화요일",
+   "main": "양념황제모둠",
+   "menu": "양념황제모둠 / 제주모자반숙성닭갈비 / 제주무항생제친환경닭갈비 / 닭목살 등",
+   "photos": [
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/82/2839782_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/80/2839780_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/78/2839778_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": false,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/81/2839781_image2_1.jpg",
+     "license": "Type3"
+    },
+    {
+     "menu": null,
+     "url": "https://tong.visitkorea.or.kr/cms/resource/79/2839779_image2_1.jpg",
+     "license": "Type3"
+    }
+   ]
   }
  }
 }
