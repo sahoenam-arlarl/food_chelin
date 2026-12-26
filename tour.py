@@ -6,7 +6,7 @@ from pathlib import Path
 import history
 
 KEY = urllib.parse.unquote(os.environ.get("TOUR_API_KEY", "").strip())  # 인코딩/디코딩 키 모두 허용
-REGION = {"부산": "26", "경기": "41", "서울": "11"}
+REGION = {"부산": "26", "경기": "41", "서울": "11", "강원": "51"}
 
 CONN = None
 ENOUGH = 30  # 지역마다 아직 안 쓴 업체가 이만큼 있으면 한 번 끊긴 것은 실패로 보지 않는다(약 10일치)
@@ -61,7 +61,8 @@ def fill(name, code):
             pool["list"] = [{k: x.get(k) for k in keep} for x in call("areaBasedList2", contentTypeId=39, lDongRegnCd=code, arrange="Q") if x.get("firstimage")]
             pool["listed"] = int(time.time())
         todo = [x for x in pool["list"] if (pool["shops"].get(x["contentid"]) or {}).get("modified") != x["modifiedtime"]]
-        for x in todo[:PER_RUN]: pool["shops"][x["contentid"]] = detail(x)
+        per = PER_RUN if len(pool["shops"]) >= 100 else PER_RUN * 2  # 새로 추가한 지역은 더 빨리 채운다
+        for x in todo[:per]: pool["shops"][x["contentid"]] = detail(x)
     finally:
         path.parent.mkdir(exist_ok=True)
         path.write_text(json.dumps(pool, ensure_ascii=False, indent=1), encoding="utf-8")
