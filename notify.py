@@ -15,19 +15,20 @@ def messages(outcome, run_url):
     if outcome != "success": out.append(f"{NAME} 발행 실패\n원인 확인: {run_url}")
     return out
 
-def send(text, photos=()):
+def send(text, photos=(), video=None):
     token, chat = (os.environ.get(k, "").strip() for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"))
     missing = [k for k, v in (("TELEGRAM_BOT_TOKEN", token), ("TELEGRAM_CHAT_ID", chat)) if not v]
     if missing:
         print("비어 있는 시크릿:", ", ".join(missing))
         return False
-    if len(photos) > 1:
+    if video: method, params = "sendVideo", {"video": video, "caption": text, "supports_streaming": "true"}  # 주소로 보낼 때 20MB까지
+    elif len(photos) > 1:
         method, params = "sendMediaGroup", {"media": json.dumps([{"type": "photo", "media": u, **({"caption": text} if not i else {})} for i, u in enumerate(photos[:10])])}
     elif photos: method, params = "sendPhoto", {"photo": photos[0], "caption": text}
     else: method, params = "sendMessage", {"text": text}
     data = urllib.parse.urlencode({"chat_id": chat, **params}).encode()
     try:
-        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/{method}", data=data, timeout=20) as r:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/{method}", data=data, timeout=60) as r:
             ok = json.load(r).get("ok", False)
     except urllib.error.HTTPError as ex:
         print(f"텔레그램 전송 실패: HTTP {ex.code}", ex.read().decode(errors="replace")[:200].replace(token, "***"))
@@ -44,5 +45,6 @@ if __name__ == "__main__":
         folder = Path(Path("drafts/latest.txt").read_text(encoding="utf-8").strip())
         raw = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}"
         urls = [f"{raw}/{p.as_posix()}" for p in sorted(folder.glob("*.jpg"))]
-        sys.exit(0 if send(f"{NAME} 시안\n" + (folder / "note.txt").read_text(encoding="utf-8").strip(), urls) else 1)
+        clip = next((f"{raw}/{p.as_posix()}" for p in sorted(folder.glob("*.mp4"))), None)
+        sys.exit(0 if send(f"{NAME} 시안\n" + (folder / "note.txt").read_text(encoding="utf-8").strip(), urls, clip) else 1)
     for m in messages(sys.argv[2], os.environ.get("RUN_URL", "")): send(m)
