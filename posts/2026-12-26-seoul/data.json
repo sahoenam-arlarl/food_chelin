@@ -1,0 +1,80 @@
+{
+ "region": "서울",
+ "date": "2026.12.26",
+ "keyword": "감자탕",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "토요일 저녁엔",
+  "감자탕"
+ ],
+ "cover": {
+  "file": "food-2.jpg",
+  "credit": "한국관광공사"
+ },
+ "sources": [
+  "한국관광공사",
+  "지도: OpenStreetMap"
+ ],
+ "shops": [
+  {
+   "id": "2837198",
+   "name": "소문난성수감자탕 별관",
+   "area": "성동구 성수동",
+   "point": "깻잎 듬뿍 올린\n성수 감자탕",
+   "address": "서울 성동구 연무장7길 4",
+   "hours": "24시간\n연중무휴",
+   "lat": 37.5429983934,
+   "lon": 127.0546063627,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2778422",
+   "name": "송가네감자탕",
+   "area": "마포구 연남동",
+   "point": "버섯 넉넉한\n연남동 감자탕",
+   "address": "서울 마포구 동교로 245",
+   "hours": "일~목 08:30~다음 날 06:00\n금·토 24시간",
+   "lat": 37.561836494,
+   "lon": 126.9240506888,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2846970",
+   "name": "금강산감자탕 방이점",
+   "area": "송파구 방이동",
+   "point": "우거지 넣고 끓인\n진한 감자탕",
+   "address": "서울 송파구 위례성대로 34",
+   "hours": "10:30~21:50\n15:00~17:00 준비시간",
+   "lat": 37.5157944469,
+   "lon": 127.116023045,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ]
+}
