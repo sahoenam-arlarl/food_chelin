@@ -1,0 +1,29 @@
+name: reel
+on:
+  push:
+    branches: ["reel/**"]
+permissions:
+  contents: write
+concurrency: ${{ github.ref }}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 reel_publish.py "${GITHUB_REF_NAME#reel/}"
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.FOOD_CHELIN_IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+      - name: 텔레그램 알림
+        if: always()
+        continue-on-error: true
+        run: python3 notify.py result "${{ job.status }}"
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      - name: 영상 브랜치 정리
+        if: success()
+        continue-on-error: true
+        run: git push origin --delete "$GITHUB_REF_NAME"

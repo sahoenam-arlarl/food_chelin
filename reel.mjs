@@ -1,5 +1,6 @@
 // 세로 영상(1080x1920, 30초). 사용법: node reel.mjs <폴더> <out.mp4> [--stills 초,초,...]
 // <폴더>/data.json의 가게마다 reel: {photos: 사진 5장, menu, reviews: 후기 요약 2개, review_source}와 map-<id>.jpg가 있어야 한다.
+// 후기 항목은 문자열이거나, 후기가 아닌 소개를 쓸 때 {text, label}이다. 가게 만들기는 reel_make.py를 쓴다.
 // 관광공사 제3유형 사진은 자르거나 글자를 얹지 않는다. 사진이 통째로 회전 벨트처럼 지나간다.
 import { createRequire } from "node:module";
 import { execFileSync } from "node:child_process";
@@ -55,7 +56,7 @@ body>*{position:absolute}i{font-style:normal;display:block;will-change:transform
 ${d.shops.map((s, k) => { const t = 2 + 8 * k, z = fit(s.name, 170, 960); return `
 <div class=nm data-t=${t} data-z=${z} style="font-size:${z}px"><span class=ln><i>${esc(s.name)}</i></span></div>
 <div class="sc menu" data-in=${t + 0.15} data-out=${t + 2} style="top:${1040 + z * 1.36 + 14}px">${lines(s.area)}${lines(s.reel.menu)}</div>
-${s.reel.reviews.map((r, j) => `<div class=sc data-in=${t + 2 + 2 * j} data-out=${t + 4 + 2 * j} style="top:1168px"><p class=tag style="color:#fff;font-weight:700;font-size:38px;margin-bottom:10px">방문 후기 요약 · 출처 ${esc(s.reel.review_source)}</p><div class=big>${lines(r)}</div></div>`).join("")}
+${s.reel.reviews.map((r, j) => `<div class=sc data-in=${t + 2 + 2 * j} data-out=${t + 4 + 2 * j} style="top:1168px"><p class=tag style="color:#fff;font-weight:700;font-size:38px;margin-bottom:10px">${esc(r.label || `방문 후기 요약 · 출처 ${s.reel.review_source}`)}</p><div class=big>${lines(r.text || r)}</div></div>`).join("")}
 <div class="sc ad" data-in=${t + 6} data-out=${t + 8} style="top:1150px">${lines(s.address)}${lines(s.hours.split("\n").slice(0, 2).join(" · "))}</div>
 <div class=map data-t=${t}><img src="${uri(dir, `map-${s.id}.jpg`)}"><small>지도 © OpenStreetMap</small></div>`; }).join("")}
 <div class="sc end" data-in=26 data-out=99><div class=big>${lines("저장해 두고\n골라 가세요")}</div><ul style="padding:0;margin:26px 0 24px">${d.shops.map((s) => `<li><span class=ln><i>${esc(s.name)} · ${esc(s.area)}</i></span></li>`).join("")}</ul><div class=fol>${lines("@food_chelin 팔로우")}</div></div>
