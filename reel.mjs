@@ -31,6 +31,7 @@ const stops = [[0, 0], [0.95, 3]]; // [도착 시각, 사진 번호]
 stops.push([26, 18], [27.2, 19], [28.4, 20]);
 
 const fit = (s, max, w) => Math.min(max, Math.floor(w / [...s].reduce((a, c) => a + (c === " " ? 0.25 : /[\x20-\x7e]/.test(c) ? 0.58 : 0.87), 0)));
+const hours = (s) => s.hours.split("\n").slice(0, 2).join(" · ");
 const headSize = Math.min(...d.headline.map((h) => fit(h, 170, 960)));
 const face = [["Medium", 500], ["Bold", 700], ["Black", 900]].map(([n, w]) => `@font-face{font-family:P;font-weight:${w};src:url('${uri(HERE, "fonts", `Pretendard-${n}.otf`)}')}`).join("");
 const html = `<!DOCTYPE html><html lang=ko><meta charset=utf-8><style>${face}
@@ -57,7 +58,7 @@ ${d.shops.map((s, k) => { const t = 2 + 8 * k, z = fit(s.name, 170, 960); return
 <div class=nm data-t=${t} data-z=${z} style="font-size:${z}px"><span class=ln><i>${esc(s.name)}</i></span></div>
 <div class="sc menu" data-in=${t + 0.15} data-out=${t + 2} style="top:${1040 + z * 1.36 + 14}px">${lines(s.area)}${lines(s.reel.menu)}</div>
 ${s.reel.reviews.map((r, j) => `<div class=sc data-in=${t + 2 + 2 * j} data-out=${t + 4 + 2 * j} style="top:1168px"><p class=tag style="color:#fff;font-weight:700;font-size:38px;margin-bottom:10px">${esc(r.label || `방문 후기 요약 · 출처 ${s.reel.review_source}`)}</p><div class=big>${lines(r.text || r)}</div></div>`).join("")}
-<div class="sc ad" data-in=${t + 6} data-out=${t + 8} style="top:1150px">${lines(s.address)}${lines(s.hours.split("\n").slice(0, 2).join(" · "))}</div>
+<div class="sc ad" data-in=${t + 6} data-out=${t + 8} style="top:1150px">${lines(s.address)}<div style="font-size:${fit(hours(s), 42, 960)}px">${lines(hours(s))}</div></div>
 <div class=map data-t=${t}><img src="${uri(dir, `map-${s.id}.jpg`)}"><small>지도 © OpenStreetMap</small></div>`; }).join("")}
 <div class="sc end" data-in=26 data-out=99><div class=big>${lines("저장해 두고\n골라 가세요")}</div><ul style="padding:0;margin:26px 0 24px">${d.shops.map((s) => `<li><span class=ln><i>${esc(s.name)} · ${esc(s.area)}</i></span></li>`).join("")}</ul><div class=fol>${lines("@food_chelin 팔로우")}</div></div>
 <script>
