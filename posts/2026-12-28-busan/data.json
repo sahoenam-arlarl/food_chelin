@@ -1,0 +1,80 @@
+{
+ "region": "부산",
+ "date": "2026.12.28",
+ "keyword": "장어",
+ "label": "오늘의 메뉴",
+ "headline": [
+  "힘이 필요한 월요일",
+  "장어 한 상"
+ ],
+ "cover": {
+  "file": "food-1.jpg",
+  "credit": "한국관광공사"
+ },
+ "sources": [
+  "한국관광공사",
+  "지도: OpenStreetMap"
+ ],
+ "shops": [
+  {
+   "id": "2848949",
+   "name": "칠암만장",
+   "area": "기장군 일광읍",
+   "point": "솥밥과 함께 나오는\n민물장어 숯불구이",
+   "address": "부산 기장군 일광읍 일광로 648",
+   "hours": "매일 11:00~20:00\n마지막 주문 19:00",
+   "lat": 35.2999235021,
+   "lon": 129.2582022533,
+   "store": {
+    "file": "store-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-1.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2786766",
+   "name": "해목",
+   "area": "해운대구 우동",
+   "point": "덮밥으로 즐기는\n히츠마부시",
+   "address": "부산 해운대구 구남로24번길 8",
+   "hours": "매일 11:00~22:00\n마지막 주문 20:50",
+   "lat": 35.1618208464,
+   "lon": 129.1596547415,
+   "store": {
+    "file": "store-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-2.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  },
+  {
+   "id": "2872496",
+   "name": "장룡수산 본점",
+   "area": "강서구 녹산동",
+   "point": "마늘과 함께 굽는\n민물장어 소금구이",
+   "address": "부산 강서구 낙동남로 749",
+   "hours": "매일 11:00~21:00\n마지막 주문 20:00",
+   "lat": 35.1214496572,
+   "lon": 128.8965341924,
+   "store": {
+    "file": "store-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   },
+   "food": {
+    "file": "food-3.jpg",
+    "credit": "한국관광공사",
+    "license": "Type3"
+   }
+  }
+ ]
+}
