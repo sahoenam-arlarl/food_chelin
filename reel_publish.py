@@ -1,9 +1,11 @@
-"""reel/<날짜-지역> 브랜치에 담긴 reels/<날짜-지역>/reel.mp4를 릴스로 발행한다. 카드가 올라간 뒤 10분에 올린다.
+"""reel/<날짜-지역> 브랜치에 담긴 reels/<날짜-지역>/reel.mp4를 릴스로 발행한다. 지역 정시 10분 뒤에 올린다.
+발행하면 posts/<날짜-지역>/(data.json, reel.json)과 가게 기록 data/shops.csv를 main에 남긴다.
 main의 posts/<날짜-지역>/reel.json이 있으면 이미 발행한 것이라 건너뛴다. 토큰은 출력하지 않는다."""
-import json, os, subprocess, sys, time, urllib.error, urllib.request
+import json, os, subprocess, sys, tempfile, time, urllib.error, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import history
 import notify
 from ig import FB, TOKEN, ApiError, call, find_account
 from publish import KST, SLOTS, caption_problems, wait
@@ -26,15 +28,17 @@ def upload(base, uid, video, caption, raw):
         return box["id"]
     return call(base, f"{uid}/media", video_url=f"{raw}/{video.as_posix()}", **args)["id"]
 
-def save(slug, posted):
+def save(slug, posted, d):
     """중복 발행을 막기 위해 발행 직후 main에 기록한다."""
     sh = lambda *a: subprocess.run(["git", *a], check=True)
     sh("config", "user.name", "github-actions"); sh("config", "user.email", "github-actions@users.noreply.github.com")
     for n in range(5):
         sh("fetch", "-q", "origin", "main"); sh("checkout", "-q", "-B", "record", "FETCH_HEAD")
-        path = Path("posts") / slug / "reel.json"
-        path.parent.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(posted))
-        sh("add", str(path)); sh("commit", "-qm", f"Record published reel {slug}")
+        folder = Path("posts") / slug
+        folder.mkdir(parents=True, exist_ok=True); (folder / "reel.json").write_text(json.dumps(posted))
+        (folder / "data.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        history.record(folder, posted.get("permalink", ""))
+        sh("add", str(folder), "data/shops.csv"); sh("commit", "-qm", f"Record published reel {slug}")
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0: return
         time.sleep(3 + 3 * n)
     sys.exit("발행은 됐지만 기록을 저장하지 못했습니다. 다시 실행하지 마세요.")
@@ -46,7 +50,10 @@ def main(slug):
     if subprocess.run(["git", "cat-file", "-e", f"FETCH_HEAD:posts/{slug}/reel.json"], capture_output=True).returncode == 0:
         return print("이미 발행한 영상입니다.")
     if bad := caption_problems(caption): sys.exit("\n".join(bad))
-    d = json.loads((Path("posts") / slug / "data.json").read_text(encoding="utf-8"))
+    d = json.loads((folder / "data.json").read_text(encoding="utf-8"))
+    with tempfile.NamedTemporaryFile(suffix=".csv") as f:  # 브랜치가 아니라 최신 main의 기록과 겹치는지 본다
+        f.write(subprocess.check_output(["git", "show", "FETCH_HEAD:data/shops.csv"])); f.flush()
+        if bad := history.problems(d, history.rows(f.name)): sys.exit("\n".join(bad))
     h, m = SLOTS[slug[11:]]
     at = datetime.strptime(slug[:10], "%Y-%m-%d").replace(hour=h, minute=m, tzinfo=KST) + AFTER
     now = datetime.now(KST)
@@ -65,7 +72,7 @@ def main(slug):
     with notify.RESULT.open("a", encoding="utf-8") as f:
         f.write(json.dumps({"topic": f"[릴스] {d.get('place') or d['region']} {d['keyword']} {len(d['shops'])}곳", "permalink": posted.get("permalink", "")}, ensure_ascii=False) + "\n")
     print("발행 완료:", slug, posted, flush=True)
-    save(slug, posted)
+    save(slug, posted, d)
 
 if __name__ == "__main__":
     main(sys.argv[1])

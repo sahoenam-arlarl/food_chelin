@@ -1,9 +1,7 @@
 name: publish
+# 2026-12-28 사용자 결정으로 카드 발행을 멈췄다. 푸시해도 돌지 않는다. 릴스는 reel.yml이 올린다.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["posts/**/caption.txt"]
 permissions:
   contents: write
 concurrency: publish
