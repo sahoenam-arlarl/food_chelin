@@ -1,6 +1,6 @@
 #!/bin/sh
-# 완성한 영상을 reel/<날짜-지역> 브랜치로 올려 발행을 예약한다. main에는 영상이 쌓이지 않는다.
-# 사용법: sh reel_push.sh <날짜-지역> <작업 폴더>   (작업 폴더에 data.json, caption.txt, reel.mp4)
+# 완성한 영상을 reel/<날짜>-top5 브랜치로 올려 발행을 예약한다. main에는 영상이 쌓이지 않는다.
+# 사용법: sh reel_push.sh <날짜>-top5 <작업 폴더>   (작업 폴더에 data.json, caption.txt, reel.mp4)
 set -eu
 slug=$1; work=$2; tmp=$(mktemp -d)
 git fetch -q origin main

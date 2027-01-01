@@ -1,4 +1,4 @@
-"""data.json의 가게 3곳으로 세로 영상을 만든다. 사용법: python3 reel_make.py <data.json이 있는 폴더> <spec.json> <작업 폴더> [--stills]
+"""data.json의 가게 5곳으로 세로 영상을 만든다. 사용법: python3 reel_make.py <data.json이 있는 폴더> <spec.json> <작업 폴더> [--stills]
 spec.json: {"<관광공사 id>": {"photos": [pool 사진 번호 5개], "menu": "...", "reviews": ["두 줄\\n요약", ...2개], "review_source": "폴레"}}
 사진 번호는 sheet.py의 <id>-<번호>.jpg와 같다. --stills면 확인용 화면(<작업 폴더>/stills)만, 없으면 <작업 폴더>/reel.mp4를 만든다."""
 import json, subprocess, sys, time, urllib.request
@@ -8,7 +8,7 @@ import history
 import mapimg
 
 HERE = Path(__file__).resolve().parent
-STILLS = "1.5," + ",".join(str(2 + 8 * k + t) for k in range(3) for t in (0.9, 1.6, 3, 5, 7)) + ",28"
+stills_at = lambda n: ",".join(map(str, [1.5] + [2 + 7 * k + t for k in range(n) for t in (0.9, 1.6, 3, 4.5, 6)] + [5 + 7 * n]))
 
 def fetch(url, path):
     if path.exists(): return
@@ -23,7 +23,8 @@ def fetch(url, path):
 def main(post, spec, work, stills=False):
     d, spec, work = json.loads((Path(post) / "data.json").read_text(encoding="utf-8")), json.loads(Path(spec).read_text(encoding="utf-8")), Path(work)
     if bad := history.problems(d): sys.exit("\n".join(bad))
-    pool = json.loads((HERE / "pool" / f"{d['region']}.json").read_text(encoding="utf-8"))["shops"]
+    pool = {}  # 서울·경기처럼 지역을 섞으면 가게마다 region을 적는다
+    for region in {s.get("region") or d["region"] for s in d["shops"]}: pool |= json.loads((HERE / "pool" / f"{region}.json").read_text(encoding="utf-8"))["shops"]
     work.mkdir(parents=True, exist_ok=True)
     for s in d["shops"]:
         r, name = spec[s["id"]], s["name"]
@@ -41,7 +42,7 @@ def main(post, spec, work, stills=False):
         s["reel"] = {**r, "photos": [f"{s['id']}-{i}.jpg" for i in n]}
         if not (m := work / f"map-{s['id']}.jpg").exists(): mapimg.make(s["lat"], s["lon"], m, size=900)
     (work / "data.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
-    subprocess.run(["node", HERE / "reel.mjs", work, *([work / "stills", "--stills", STILLS] if stills else [work / "reel.mp4"])], check=True)
+    subprocess.run(["node", HERE / "reel.mjs", work, *([work / "stills", "--stills", stills_at(len(d["shops"]))] if stills else [work / "reel.mp4"])], check=True)
 
 if __name__ == "__main__":
     main(*sys.argv[1:4], stills="--stills" in sys.argv)

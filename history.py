@@ -12,11 +12,11 @@ def rows(file=None):
     with file.open(encoding="utf-8-sig", newline="") as f: return list(csv.DictReader(f))
 
 def problems(d, past=None):
-    """가게가 3곳 미만이거나, 카드 안에서 또는 예전 게시와 겹치면 이유를 돌려준다."""
+    """가게가 5곳이 아니거나, 카드 안에서 또는 예전 게시와 겹치면 이유를 돌려준다."""
     out, past = [], rows() if past is None else past
     ids, names = {r["id"] for r in past}, {norm(r["name"]) for r in past}
     if d.get("sample"): out.append("샘플 카드는 게시할 수 없습니다")
-    if not 3 <= len(d["shops"]) <= 8: out.append(f"가게는 3~8곳이어야 합니다 (현재 {len(d['shops'])}곳)")
+    if len(d["shops"]) != 5: out.append(f"가게는 5곳이어야 합니다 (현재 {len(d['shops'])}곳)")
     for s in d["shops"]:
         if not s.get("id"): out.append(f"{s['name']}: 관광공사 id가 없습니다")
         elif str(s["id"]) in ids or norm(s["name"]) in names: out.append(f"{s['name']}: 이미 소개한 가게입니다")
@@ -25,7 +25,7 @@ def problems(d, past=None):
 
 def record(folder, permalink):
     d, old = json.loads((folder / "data.json").read_text(encoding="utf-8")), rows()
-    old += [{"date": folder.name[:10], "region": d["region"], "keyword": d["keyword"], "id": s["id"], "name": s["name"], "address": s["address"], "permalink": permalink} for s in d["shops"]]
+    old += [{"date": folder.name[:10], "region": s.get("region") or d["region"], "keyword": d["keyword"], "id": s["id"], "name": s["name"], "address": s["address"], "permalink": permalink} for s in d["shops"]]
     FILE.parent.mkdir(exist_ok=True)
     with FILE.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, FIELDS); w.writeheader(); w.writerows(old)

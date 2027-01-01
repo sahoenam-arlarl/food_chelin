@@ -1,8 +1,9 @@
-"""영상 배경음을 직접 합성한다(저작권 음원 없음). 사용법: python3 reel_music.py out.wav '[사진이 바뀌는 시각, ...]'"""
+"""영상 배경음을 직접 합성한다(저작권 음원 없음). 사용법: python3 reel_music.py out.wav '[사진이 바뀌는 시각, ...]' <길이(짝수 초)>"""
 import json, sys, wave
 import numpy as np
 
-SR, LEN, BEAT = 48000, 30, 0.5
+SR, LEN, BEAT = 48000, int(sys.argv[3]), 0.5
+BARS = LEN // 2
 N = SR * LEN
 mix, wet = np.zeros(N), np.zeros(N)
 rng = np.random.default_rng(7)
@@ -34,9 +35,9 @@ K, C = kick(), noise(.16, 900, 6000, 28)
 H = [noise(.05, 7000, 14000, 70) for _ in range(4)]
 CH = [(53, [65, 69, 72, 76]), (52, [64, 67, 71, 74]), (50, [62, 65, 69, 72]), (48, [60, 64, 67, 71])]  # Fmaj7 Em7 Dm7 Cmaj7
 RIFF = [(0, 0), (.75, 2), (1.5, 3), (2, 1), (2.75, 2), (3.5, 3)]
-for bar in range(15):
-    t0 = bar * 4 * BEAT; root, ch = CH[bar % 4] if bar < 14 else CH[3]
-    last = bar == 14
+for bar in range(BARS):
+    t0 = bar * 4 * BEAT; root, ch = CH[bar % 4] if bar < BARS - 1 else CH[3]
+    last = bar == BARS - 1
     for b, k in RIFF[:1] if last else RIFF:
         put(wet, t0 + b*BEAT, pluck(ch[k] + 12), .30)
         if b in (0, 2): [put(wet, t0 + b*BEAT, pluck(n, 1.1), .13) for n in ch]

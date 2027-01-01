@@ -1,6 +1,6 @@
-"""reel/<날짜-지역> 브랜치에 담긴 reels/<날짜-지역>/reel.mp4를 릴스로 발행한다. 지역 정시 10분 뒤에 올린다.
-발행하면 posts/<날짜-지역>/(data.json, reel.json)과 가게 기록 data/shops.csv를 main에 남긴다.
-main의 posts/<날짜-지역>/reel.json이 있으면 이미 발행한 것이라 건너뛴다. 토큰은 출력하지 않는다."""
+"""reel/<날짜>-top5 브랜치에 담긴 reels/<날짜>-top5/reel.mp4를 릴스로 발행한다. 매일 오전 8시 정각에 올린다.
+발행하면 posts/<날짜>-top5/(data.json, reel.json)과 가게 기록 data/shops.csv를 main에 남긴다.
+main의 posts/<날짜>-top5/reel.json이 있으면 이미 발행한 것이라 건너뛴다. 토큰은 출력하지 않는다."""
 import json, os, subprocess, sys, tempfile, time, urllib.error, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -10,7 +10,7 @@ import notify
 from ig import FB, TOKEN, ApiError, call, find_account
 from publish import KST, SLOTS, caption_problems, wait
 
-AFTER, EARLY, LATE = timedelta(minutes=10), timedelta(minutes=75), timedelta(hours=3)
+EARLY, LATE = timedelta(minutes=85), timedelta(hours=3)
 
 def prepare(base, uid, video, caption, raw):
     """올리고 처리가 끝날 때까지 기다린다. 아직 게시 전이라 여러 번 시도해도 중복되지 않는다. 마지막엔 공개 주소로 넘긴다."""
@@ -67,7 +67,7 @@ def main(slug):
         f.write(subprocess.check_output(["git", "show", "FETCH_HEAD:data/shops.csv"])); f.flush()
         if bad := history.problems(d, history.rows(f.name)): sys.exit("\n".join(bad))
     h, m = SLOTS[slug[11:]]
-    at = datetime.strptime(slug[:10], "%Y-%m-%d").replace(hour=h, minute=m, tzinfo=KST) + AFTER
+    at = datetime.strptime(slug[:10], "%Y-%m-%d").replace(hour=h, minute=m, tzinfo=KST)
     now = datetime.now(KST)
     if not (folder / "late_ok").exists() and not at - EARLY <= now <= at + LATE: sys.exit(f"{slug}: 발행 시간대가 아닙니다.")
     base, uid = find_account()
@@ -81,7 +81,7 @@ def main(slug):
     try: posted["permalink"] = call(base, f"{posted['id']}?fields=permalink")["permalink"]
     except (ApiError, KeyError) as e: print("게시물 주소 확인 실패:", e)
     with notify.RESULT.open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"topic": f"[릴스] {d.get('place') or d['region']} {d['keyword']} {len(d['shops'])}곳", "permalink": posted.get("permalink", "")}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"topic": f"[릴스] {d.get('place') or d['region']} {d['keyword']} TOP {len(d['shops'])}", "permalink": posted.get("permalink", "")}, ensure_ascii=False) + "\n")
     print("발행 완료:", slug, posted, flush=True)
     save(slug, posted, d)
 
