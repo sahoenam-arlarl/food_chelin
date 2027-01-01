@@ -12,10 +12,22 @@ from publish import KST, SLOTS, caption_problems, wait
 
 AFTER, EARLY, LATE = timedelta(minutes=10), timedelta(minutes=75), timedelta(hours=3)
 
-def upload(base, uid, video, caption, raw):
+def prepare(base, uid, video, caption, raw):
+    """올리고 처리가 끝날 때까지 기다린다. 아직 게시 전이라 여러 번 시도해도 중복되지 않는다. 마지막엔 공개 주소로 넘긴다."""
+    for n in range(4):
+        try:
+            box = upload(base, uid, video, caption, raw, direct=n < 3)
+            wait(base, box)
+            return box
+        except (ApiError, OSError, SystemExit) as e:
+            if n == 3: raise ApiError(str(e)) from None
+            print(f"영상 준비 {n + 1}번째 실패, 다시 시도합니다: {e}", flush=True)
+            time.sleep(20 * (n + 1))
+
+def upload(base, uid, video, caption, raw, direct=True):
     """파일을 직접 올린다. 이 방식을 쓸 수 없는 토큰이면 공개 주소로 넘긴다."""
     args = {"media_type": "REELS", "caption": caption, "share_to_feed": "true", "thumb_offset": 1500}
-    if base == FB:
+    if base == FB and direct:
         box = call(base, f"{uid}/media", upload_type="resumable", **args)
         size = video.stat().st_size
         req = urllib.request.Request(f"https://rupload.facebook.com/ig-api-upload/{FB.rsplit('/', 1)[1]}/{box['id']}", data=video.read_bytes(),
@@ -61,8 +73,7 @@ def main(slug):
     base, uid = find_account()
     raw = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}"
     try:
-        box = upload(base, uid, video, caption, raw)
-        wait(base, box)
+        box = prepare(base, uid, video, caption, raw)
         print("영상 준비 완료", flush=True)
         time.sleep(max(0, (at - datetime.now(KST)).total_seconds()))
         posted = {"id": call(base, f"{uid}/media_publish", creation_id=box)["id"]}
